@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy policy: SlopVoid</title>
-<meta name="description" content="SlopVoid collects nothing. It has no account, no analytics and no servers. Everything happens in your browser.">
+<meta name="description" content="SlopVoid has no account and no analytics, and everything happens in your browser. Sharing fingerprints of AI-labelled media is optional and off by default.">
 <meta name="theme-color" content="#0D0D0D" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#F8F8F6" media="(prefers-color-scheme: light)">
 <link rel="canonical" href="https://ryannapp12.github.io/slopvoid/privacy.html">
@@ -38,24 +38,25 @@ try { var t = localStorage.getItem('slopvoid-theme'); if (t === 'light' || t ===
 <main>
 <div class="wrap narrow doc" id="policy">
   <h1>Privacy policy</h1>
-  <p class="date">Effective 21 December 2026</p>
+  <p class="date">Effective 22 December 2026</p>
 
   <h2>The short version</h2>
-  <p>SlopVoid does not collect, store, sell or share any information about you. It has no accounts, no analytics and no servers of its own.</p>
+  <p>SlopVoid does not collect, store, sell or share any information about you. It has no accounts and no analytics. Unless you switch on the optional SlopVoid network, nothing leaves your device. If you do switch it on, the only thing shared is fingerprints of media that a site itself labelled as AI, as described below.</p>
 
   <h2>What the extension does on your device</h2>
   <ul>
     <li><b>Reads the pages you visit.</b> To find AI labels, tags and writing patterns, SlopVoid reads the content of web pages in your browser. That reading happens on your device and the content is never sent anywhere.</li>
     <li><b>Reads image files.</b> To check an image for Content Credentials or generator details, SlopVoid requests the image from the same address the page already loaded it from, usually straight from your browser's cache, and inspects the file on your device. It contacts no other server.</li>
     <li><b>Looks at pictures, if you switch the visual check on.</b> The visual check is off unless you turn it on. When it is on, SlopVoid takes the picture or a single video frame from a post and runs it through a vision model that is part of the extension and runs on your device. The picture is not sent anywhere and is not kept.</li>
-    <li><b>Keeps fingerprints of labelled media.</b> When a site itself labels a picture or video as AI, SlopVoid works out a fingerprint of it, a 32-character number based on its light and dark patches, and keeps that number in your browser's extension storage. It uses the list to recognise the same media if it appears again without a label. A fingerprint is not the picture, and the picture cannot be rebuilt from it. No web address, account name or history is stored with it, only the name of the site that applied the label. The list stays on this device, is not synced and is not sent anywhere. You can clear it from the SlopVoid popup, under "Seen before", or turn the feature off there.</li>
+    <li><b>Keeps fingerprints of labelled media.</b> When a site itself labels a picture or video as AI, SlopVoid works out a fingerprint of it, a 32-character number based on its light and dark patches, and keeps that number in your browser's extension storage. It uses the list to recognise the same media if it appears again without a label. A fingerprint is not the picture, and the picture cannot be rebuilt from it. No web address, account name or history is stored with it, only the name of the site that applied the label. The list stays on this device and is not synced. It is not sent anywhere unless you switch on the SlopVoid network, described next. You can clear it from the SlopVoid popup, under "Seen before", or turn the feature off there.</li>
+    <li><b>Shares fingerprints, only if you switch the SlopVoid network on.</b> The network is off unless you turn it on in the popup. When it is on, SlopVoid sends the fingerprints of media that a site labelled as AI to the SlopVoid network server, and downloads the list of fingerprints that other people's browsers reported. Each report holds the fingerprint, which second of a video it came from, a short random tag that groups frames of one video, the name of the site that applied the label, and a random number your install made up so the server can count how many different installs reported the same media. It holds no web address, account name, picture, page content or history. Matching happens on your device against the whole downloaded list, so the server is never asked about anything you are looking at. The server does not write down your internet address; it holds it in memory for up to two minutes to limit how fast one address can send requests. The server runs on Render, a hosting company, which handles the connection and may keep its own routine connection records. Switch the network off in the popup at any time and nothing more is sent.</li>
     <li><b>Stores your settings.</b> Your choices, such as blur or remove and any sites you paused, are saved in your browser's extension storage. If you use your browser's sync feature, the browser may sync those settings between your own devices. We never receive them.</li>
     <li><b>Remembers accounts that keep getting AI labels.</b> When a site itself labels a post as AI, SlopVoid notes the account's name in your browser's extension storage, so it can treat that account's other posts with more suspicion. The list stays on this device, is not synced and is never sent anywhere. You can clear it from the SlopVoid popup, under "Who posted it", or turn the feature off there.</li>
     <li><b>Starts in tabs that are already open.</b> Right after an install or an update, SlopVoid loads itself into your open tabs so you do not have to refresh them.</li>
   </ul>
 
   <h2>What we collect</h2>
-  <p>Nothing. No browsing history, no page content, no identifiers, no usage statistics, no crash reports.</p>
+  <p>Nothing about you. No browsing history, no page content, no usage statistics, no crash reports. With the SlopVoid network switched off, which is how it starts, nothing at all is received from your browser. With it switched on, the server receives only the fingerprint reports described above.</p>
 
   <h2>Permissions, and why they are needed</h2>
   <ul>
