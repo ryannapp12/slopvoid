@@ -30,7 +30,7 @@ browser, not inside phone apps.
 
 ## Privacy
 
-Everything runs on your device. SlopVoid collects nothing and sends nothing.
+Detection runs on your device. Out of the box SlopVoid collects nothing and sends nothing. Three optional features, all off until you switch them on, use the SlopVoid server: the network shares fingerprints of AI media, Cloud sends the ids of YouTube videos on your screen, and Cloud on every site sends small copies of pictures in your feeds. Details are in the [privacy policy](https://slopvoid.com/privacy.html).
 Read the [privacy policy](https://slopvoid.com/privacy.html).
 
 ## Help
