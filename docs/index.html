@@ -260,7 +260,7 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
         <p class="gap-4">Remove hides mistakes too, because there is nothing left to click. Truvexa's panel shows how many items were removed from the page you are on. If you want to check its work, use Blur for a few days first.</p>
       </div>
       <figure class="popup">
-        <img src="img/popup.png" width="348" height="729" alt="Truvexa's settings panel. It shows the site name, how many posts were flagged, four buttons for Label, Blur, Collapse and Remove, and switches for each kind of evidence.">
+        <img src="img/popup.png" width="348" height="846" alt="Truvexa's settings panel. It shows the site name, how many posts were flagged, four buttons for Label, Blur, Collapse and Remove, and switches for each kind of evidence.">
         <figcaption>Truvexa's panel. Click the T icon in your toolbar to open it.</figcaption>
       </figure>
     </div>
@@ -272,7 +272,7 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
         <tbody>
           <tr><td><span class="badge sure">AI-generated</span></td><td>Strong evidence. The site itself labelled the post as AI, the image file says an AI tool made it, or two different kinds of evidence agree.</td></tr>
           <tr><td><span class="badge">Likely AI</span></td><td>The person who posted it said so, with a tag such as #aiart or a caption such as "AI video" or "made with Sora".</td></tr>
-          <tr><td><span class="badge maybe">Possibly AI</span></td><td>A hint, such as the writing style or an account that calls itself AI. Truvexa only adds this label. It never blurs or removes on a hint alone.</td></tr>
+          <tr><td><span class="badge maybe">Possibly AI</span></td><td>A hint, such as the writing style, an account that calls itself AI, or the visual check. Truvexa only adds this label. It never blurs or removes on a hint alone.</td></tr>
         </tbody>
       </table>
     </div>
@@ -290,7 +290,7 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
   <!-- ===================================================== HOW -->
   <section id="how">
     <h2>How it decides</h2>
-    <p class="intro">Truvexa does not guess from how a picture looks. It acts on evidence it can point to, tells you which evidence it found, and gets more confident when different kinds of evidence agree.</p>
+    <p class="intro">Truvexa acts on evidence it can point to, tells you which evidence it found, and gets more confident when different kinds of evidence agree.</p>
     <div class="grid c2">
       <div class="card"><span class="tag">Most reliable</span><h3>Labels the site added</h3><p>Instagram, Facebook, TikTok, YouTube and X mark some posts as AI, with wording such as "AI info", "AI-generated", "Made with AI" or "Altered or synthetic content". Truvexa reads those marks and acts on them.</p></div>
       <div class="card"><span class="tag">Most reliable</span><h3>Proof inside the image file</h3><p>Many AI tools stamp their images with Content Credentials, or leave the name of the generator and its settings inside the file. Truvexa reads the file and finds them.</p></div>
@@ -298,13 +298,14 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
       <div class="card"><span class="tag">Good</span><h3>Tags from the creator</h3><p>Posts their creators tagged with things like #aiart, #midjourney or #sora. The person who posted it said so.</p></div>
       <div class="card"><span class="tag">Good</span><h3>What the post says</h3><p>Captions and titles that describe their own picture or video as AI, such as "AI video", "AI-generated" or "made with Sora". Posts that only talk about AI, with no picture or video, are left alone. On X, a Community Note saying the media is AI-generated counts as strong evidence.</p></div>
       <div class="card"><span class="tag low">Hint</span><h3>Who posted it</h3><p>Accounts that call themselves AI in their name, and accounts whose posts keep getting AI labels from the site. Truvexa remembers those accounts on your device only. A hint alone never blurs or removes anything. A hint together with other evidence does.</p></div>
+      <div class="card"><span class="tag low">Beta, off by default</span><h3>Visual check</h3><p>Looks at the picture or video frame itself with a small vision model that runs inside your browser. It catches many AI pictures that carry no label at all, misses others, and is occasionally wrong about a real photo. So it only ever adds a "Possibly AI" label, unless other evidence agrees. Switch it on in the Truvexa panel. Chrome, Edge and Brave on a computer only, for now.</p></div>
       <div class="card"><span class="tag low">Least reliable</span><h3>Writing style</h3><p>Text that reads like unedited AI writing. This is a guess, people write this way too, and Truvexa marks it as a guess. You can switch it off.</p></div>
-      <div class="card"><span class="tag">Private</span><h3>All on your device</h3><p>The checking happens inside your browser. Truvexa does not send pages, pictures or anything else to a server to be analysed.</p></div>
+      <div class="card"><span class="tag">Private</span><h3>All on your device</h3><p>The checking happens inside your browser, the visual check included: its model is part of the download and runs on your computer. Truvexa does not send pages, pictures or anything else to a server to be analysed.</p></div>
     </div>
 
     <h3 class="gap-6">What it cannot do</h3>
     <ul>
-      <li><b>It cannot tell AI from real by looking.</b> Truvexa does not inspect the pixels of a photo or the frames of a video. If nobody labelled an AI post and the file carries no trace of how it was made, it gets through. No tool can catch those reliably, and Truvexa does not pretend to.</li>
+      <li><b>It cannot be sure by looking.</b> With the visual check off, Truvexa does not inspect pictures at all, so an AI post that nobody labelled and that carries no trace of how it was made gets through. With the visual check on, it catches many of those, not all, and it can mislabel a real photo. No tool can do this reliably, and Truvexa does not pretend to.</li>
       <li><b>Most social sites strip the proof from image files.</b> So on Instagram, Facebook, TikTok, X and Reddit, Truvexa depends on the site's own label and on what the creator wrote: tags, captions and account names. The file check helps most on blogs, news sites and forums.</li>
       <li><b>Tags and captions are sometimes wrong.</b> A video about AI tools can carry an AI hashtag, or say "AI video" in its title, without being AI-made. It will be marked "Likely AI". Click the label to see it.</li>
       <li><b>It does not work inside phone apps.</b> Only on websites, in a browser.</li>
