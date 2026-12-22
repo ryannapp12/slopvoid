@@ -3,28 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Truvexa: experience a more human internet</title>
-<meta name="description" content="Truvexa is a free browser extension that detects and filters AI-generated content as you browse. It labels, blurs or removes posts, videos and images that carry evidence of being AI-generated. Install steps for Windows, Mac, Linux and Chromebook.">
-<meta name="theme-color" content="#09090F" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#FAFAFC" media="(prefers-color-scheme: light)">
+<title>SlopVoid: take back your internet</title>
+<meta name="description" content="SlopVoid is a free browser extension that detects, filters and controls AI-generated content across the web. It labels, blurs or removes posts, videos and images that carry evidence of being AI-generated. Install steps for Windows, Mac, Linux and Chromebook.">
+<meta name="theme-color" content="#0D0D0D" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F8F8F6" media="(prefers-color-scheme: light)">
 <link rel="canonical" href="https://ryannapp12.github.io/truvexa/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Truvexa: experience a more human internet">
-<meta property="og:site_name" content="Truvexa">
-<meta property="og:description" content="Detect and filter AI-generated content as you browse. A free browser extension, private by design.">
+<meta property="og:title" content="SlopVoid: take back your internet">
+<meta property="og:site_name" content="SlopVoid">
+<meta property="og:description" content="Detect, filter and control AI-generated content across the web. Your internet. Your rules. A free browser extension, private by design.">
 <meta property="og:url" content="https://ryannapp12.github.io/truvexa/">
 <meta property="og:image" content="https://ryannapp12.github.io/truvexa/img/social-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Truvexa logo above the words Beyond the synthetic.">
+<meta property="og:image:alt" content="The SlopVoid logo above the headline Unf*ck your feed.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
-<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 <script>
 document.documentElement.className = 'js';
-try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+try { var t = localStorage.getItem('slopvoid-theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
 </script>
 </head>
 <body>
@@ -32,7 +33,7 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="./" aria-label="Truvexa home"><!--logo--><svg class="logo" viewBox="0 0 561.7 84" aria-hidden="true" focusable="false"><path fill="#9175FF" d="M0 0L120 0L98 24L77 24L77 84L43 84L43 24L22 24Z"/><path fill="#6040D9" d="M77 24L77 38L43 67L43 53Z"/><path fill="currentColor" d="M164.61 80Q159.24 80 156.09 76.83Q152.95 73.66 152.95 68.27L152.95 32.09L137 32.09L137 21.89L152.95 21.89L152.95 2.56L165.1 2.56L165.1 21.89L182.55 21.89L182.55 32.09L165.1 32.09L165.1 66.25Q165.1 69.79 168.48 69.79L180.55 69.79L180.55 80ZM195.87 80L195.87 21.89L207.78 21.89L207.78 28.69L209.65 28.69Q211.08 25.04 214.17 23.35Q217.26 21.65 221.89 21.65L228.85 21.65L228.85 32.55L221.45 32.55Q215.49 32.55 211.75 35.8Q208.01 39.03 208.01 45.82L208.01 80ZM262.81 81.03Q256.22 81.03 251.05 78.09Q245.87 75.14 242.93 69.7Q239.99 64.26 239.99 56.81L239.99 21.89L252.14 21.89L252.14 55.88Q252.14 63.43 255.91 67.04Q259.66 70.67 266.34 70.67Q273.88 70.67 278.4 65.66Q282.92 60.67 282.92 51.24L282.92 21.89L295.07 21.89L295.07 80L283.15 80L283.15 71.3L281.28 71.3Q279.61 74.83 275.39 77.94Q271.17 81.03 262.81 81.03ZM325.53 80L305.89 21.89L318.81 21.89L334.25 71.04L336.12 71.04L351.55 21.89L364.47 21.89L344.83 80ZM399.93 81.65Q391.15 81.65 384.53 77.94Q377.9 74.22 374.2 67.46Q370.51 60.68 370.51 51.64L370.51 50.23Q370.51 41.15 374.17 34.4Q377.83 27.67 384.38 23.95Q390.91 20.23 399.48 20.23Q407.89 20.23 414.21 23.9Q420.51 27.57 424.05 34.19Q427.59 40.81 427.59 49.7L427.59 54.32L382.81 54.32Q383.09 61.98 388.02 66.49Q392.94 70.98 400.23 70.98Q407.1 70.98 410.57 67.94Q414.04 64.9 415.86 60.88L425.99 66.03Q424.29 69.38 421.17 73.03Q418.04 76.66 412.93 79.15Q407.82 81.65 399.93 81.65ZM382.92 44.95L415.26 44.95Q414.78 38.41 410.5 34.65Q406.22 30.9 399.41 30.9Q392.48 30.9 388.2 34.65Q383.91 38.41 382.92 44.95ZM432.59 80L454.77 50.62L433.03 21.89L447.33 21.89L462.56 42.76L464.44 42.76L479.67 21.89L493.97 21.89L472.23 50.62L494.41 80L479.92 80L464.44 58.64L462.56 58.64L447.08 80ZM523.34 81.65Q517.17 81.65 512.24 79.5Q507.31 77.37 504.43 73.24Q501.56 69.11 501.56 63.22Q501.56 57.28 504.43 53.31Q507.31 49.34 512.33 47.34Q517.36 45.34 523.72 45.34L541.5 45.34L541.5 41.58Q541.5 36.47 538.41 33.38Q535.32 30.29 528.96 30.29Q522.72 30.29 519.4 33.24Q516.09 36.19 515.01 40.98L503.72 37.28Q505.14 32.6 508.24 28.76Q511.34 24.92 516.54 22.58Q521.73 20.23 529.11 20.23Q540.43 20.23 546.9 25.97Q553.35 31.71 553.35 42.39L553.35 66.34Q553.35 69.88 556.66 69.88L561.66 69.88L561.66 80L552.57 80Q548.45 80 545.87 77.86Q543.29 75.72 543.29 72.09L543.29 71.73L541.41 71.73Q540.57 73.55 538.65 75.92Q536.72 78.28 533.07 79.96Q529.4 81.65 523.34 81.65ZM525.21 71.6Q532.44 71.6 536.97 67.41Q541.5 63.23 541.5 55.96L541.5 54.7L524.46 54.7Q519.63 54.7 516.66 56.78Q513.71 58.87 513.71 62.87Q513.71 66.88 516.78 69.24Q519.86 71.6 525.21 71.6Z"/></svg><!--/logo--></a>
+    <a class="brand" href="./" aria-label="SlopVoid home"><!--logo--><svg class="logo" viewBox="0 0 573.5 100" aria-hidden="true" focusable="false"><path class="logo-mark" d="M80.46 10.35A50 50 0 0 0 10.35 80.46L31.28 59.52A21 21 0 0 1 59.52 31.28ZM89.65 19.54A50 50 0 0 1 19.54 89.65L40.48 68.72A21 21 0 0 0 68.72 40.48Z"/><path class="logo-word" d="M151.04 77.5Q140.66 77.5 134.03 73Q127.39 68.51 126 60.16L138.41 56.95Q139.16 60.7 140.93 62.84Q142.69 64.98 145.31 65.89Q147.94 66.8 151.04 66.8Q155.75 66.8 157.99 65.14Q160.24 63.48 160.24 61.02Q160.24 58.56 158.1 57.22Q155.96 55.88 151.25 55.03L148.26 54.49Q142.69 53.42 138.09 51.55Q133.49 49.68 130.71 46.36Q127.93 43.04 127.93 37.8Q127.93 29.88 133.7 25.66Q139.48 21.43 148.9 21.43Q157.78 21.43 163.66 25.39Q169.55 29.35 171.37 35.77L158.85 39.62Q157.99 35.55 155.37 33.84Q152.75 32.13 148.9 32.13Q145.05 32.13 143.01 33.47Q140.98 34.8 140.98 37.16Q140.98 39.73 143.12 40.96Q145.26 42.19 148.9 42.83L151.89 43.37Q157.89 44.44 162.75 46.2Q167.62 47.97 170.46 51.23Q173.29 54.49 173.29 60.06Q173.29 68.4 167.25 72.95Q161.2 77.5 151.04 77.5ZM183.78 76L183.78 1.1L197.26 1.1L197.26 76ZM236.21 77.5Q228.29 77.5 221.98 74.29Q215.67 71.08 212.03 64.98Q208.39 58.88 208.39 50.32L208.39 48.61Q208.39 40.05 212.03 33.95Q215.67 27.85 221.98 24.64Q228.29 21.43 236.21 21.43Q244.13 21.43 250.44 24.64Q256.75 27.85 260.39 33.95Q264.03 40.05 264.03 48.61L264.03 50.32Q264.03 58.88 260.39 64.98Q256.75 71.08 250.44 74.29Q244.13 77.5 236.21 77.5ZM236.21 65.51Q242.42 65.51 246.48 61.5Q250.55 57.49 250.55 50L250.55 48.93Q250.55 41.44 246.54 37.43Q242.52 33.41 236.21 33.41Q230 33.41 225.94 37.43Q221.87 41.44 221.87 48.93L221.87 50Q221.87 57.49 225.94 61.5Q230 65.51 236.21 65.51ZM275.16 97.4L275.16 22.93L288.43 22.93L288.43 29.35L290.35 29.35Q292.17 26.24 296.02 23.84Q299.88 21.43 307.04 21.43Q313.46 21.43 318.92 24.59Q324.38 27.74 327.69 33.84Q331.01 39.94 331.01 48.61L331.01 50.32Q331.01 58.99 327.69 65.09Q324.38 71.19 318.92 74.34Q313.46 77.5 307.04 77.5Q302.23 77.5 298.97 76.37Q295.7 75.25 293.72 73.49Q291.74 71.72 290.57 69.9L288.64 69.9L288.64 97.4ZM302.98 65.73Q309.29 65.73 313.41 61.72Q317.53 57.7 317.53 50L317.53 48.93Q317.53 41.23 313.36 37.21Q309.18 33.2 302.98 33.2Q296.77 33.2 292.6 37.21Q288.43 41.23 288.43 48.93L288.43 50Q288.43 57.7 292.6 61.72Q296.77 65.73 302.98 65.73ZM351.77 76L334.86 22.93L349.2 22.93L361.51 66.16L363.43 66.16L375.74 22.93L390.08 22.93L373.17 76ZM421.75 77.5Q413.83 77.5 407.52 74.29Q401.2 71.08 397.57 64.98Q393.93 58.88 393.93 50.32L393.93 48.61Q393.93 40.05 397.57 33.95Q401.2 27.85 407.52 24.64Q413.83 21.43 421.75 21.43Q429.67 21.43 435.98 24.64Q442.29 27.85 445.93 33.95Q449.57 40.05 449.57 48.61L449.57 50.32Q449.57 58.88 445.93 64.98Q442.29 71.08 435.98 74.29Q429.67 77.5 421.75 77.5ZM421.75 65.51Q427.95 65.51 432.02 61.5Q436.09 57.49 436.09 50L436.09 48.93Q436.09 41.44 432.07 37.43Q428.06 33.41 421.75 33.41Q415.54 33.41 411.48 37.43Q407.41 41.44 407.41 48.93L407.41 50Q407.41 57.49 411.48 61.5Q415.54 65.51 421.75 65.51ZM460.7 76L460.7 22.93L474.18 22.93L474.18 76ZM467.44 16.72Q463.8 16.72 461.28 14.37Q458.77 12.01 458.77 8.16Q458.77 4.31 461.28 1.96Q463.8 -0.4 467.44 -0.4Q471.18 -0.4 473.64 1.96Q476.1 4.31 476.1 8.16Q476.1 12.01 473.64 14.37Q471.18 16.72 467.44 16.72ZM509.27 77.5Q502.96 77.5 497.45 74.34Q491.94 71.19 488.62 65.09Q485.31 58.99 485.31 50.32L485.31 48.61Q485.31 39.94 488.62 33.84Q491.94 27.74 497.4 24.59Q502.85 21.43 509.27 21.43Q514.09 21.43 517.35 22.55Q520.62 23.68 522.65 25.39Q524.68 27.1 525.75 29.03L527.68 29.03L527.68 1.1L541.16 1.1L541.16 76L527.89 76L527.89 69.58L525.97 69.58Q524.15 72.58 520.35 75.04Q516.55 77.5 509.27 77.5ZM513.34 65.73Q519.55 65.73 523.72 61.72Q527.89 57.7 527.89 50L527.89 48.93Q527.89 41.23 523.77 37.21Q519.65 33.2 513.34 33.2Q507.13 33.2 502.96 37.21Q498.79 41.23 498.79 48.93L498.79 50Q498.79 57.7 502.96 61.72Q507.13 65.73 513.34 65.73Z"/><path class="logo-dot" d="M563.36 77.5Q559.03 77.5 556.09 74.64Q553.14 71.77 553.14 67.31Q553.14 62.84 556.09 60Q559.03 57.17 563.36 57.17Q567.7 57.17 570.59 60.02Q573.47 62.89 573.47 67.35Q573.47 71.83 570.59 74.66Q567.7 77.5 563.36 77.5Z"/></svg><!--/logo--></a>
     <nav aria-label="On this page">
       <a href="#install">Install</a>
       <a href="#use" class="opt">How to use</a>
@@ -51,13 +52,13 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
 <div class="wrap">
 
   <div class="hero">
-    <p class="kicker">Beyond the synthetic.</p>
-    <h1>Experience a more <em>human</em> internet.</h1>
-    <p class="lead">Detect and filter AI-generated content as you browse. Truvexa is a free browser extension that finds posts, videos and images carrying evidence of being AI-generated, then labels, blurs or removes them. You choose.</p>
+    <h1>Unf*ck your feed<em>.</em></h1>
+    <p class="support">The internet deserves better.</p>
+    <p class="lead">Detect, filter and control AI-generated content across the web. Your internet. Your rules.</p>
     <div class="cta">
-      <a class="btn" id="cta-main" href="https://github.com/ryannapp12/truvexa/releases/latest/download/truvexa-chrome.zip">Download for Chrome, Edge and Brave</a>
-      <a class="btn ghost" id="cta-alt" href="https://github.com/ryannapp12/truvexa/releases/latest/download/truvexa-firefox.zip">Download for Firefox</a>
-      <a class="btn ghost" id="cta-steps" href="#install">Install steps</a>
+      <a class="btn" id="cta-main" href="https://github.com/ryannapp12/truvexa/releases/latest/download/slopvoid-chrome.zip">Add to Chrome</a>
+      <a class="btn ghost" id="cta-alt" href="https://github.com/ryannapp12/truvexa/releases/latest/download/slopvoid-firefox.zip">Add to Firefox</a>
+      <a class="btn ghost" id="cta-steps" href="#how">See how it works</a>
     </div>
     <p class="detect" id="detect">After the download, follow the install steps below. It takes about two minutes.</p>
     <ul class="facts" aria-label="Key facts">
@@ -73,10 +74,15 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
     </div>
   </div>
 
+  <div class="manifesto">
+    <p class="big">Not everything needs to be generated.</p>
+    <p>SlopVoid is a free browser extension that finds posts, videos and images carrying evidence of being AI-generated, then labels, blurs or removes them. It exists to give you control over how much AI-generated content you see. No detector is certain, so every label says why it fired and how sure it is.</p>
+  </div>
+
   <!-- ===================================================== INSTALL -->
   <section id="install">
-    <h2>Install Truvexa</h2>
-    <p class="intro">Pick your browser. The steps change to match. Truvexa is not in the browser stores yet, so for now it is installed by hand. It is safe and takes about two minutes.</p>
+    <h2>Install SlopVoid</h2>
+    <p class="intro">Pick your browser. The steps change to match. SlopVoid is not in the browser stores yet, so for now it is installed by hand. It is safe and takes about two minutes.</p>
 
     <div class="picker">
       <span class="label" id="pick-browser">Your browser</span>
@@ -110,23 +116,23 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
 
       <ol class="steps">
         <li>
-          <h4>Download Truvexa</h4>
-          <p>Click the button. A file named <code>truvexa-chrome.zip</code> is saved to your Downloads folder.</p>
-          <p><a class="btn small" href="https://github.com/ryannapp12/truvexa/releases/latest/download/truvexa-chrome.zip">Download truvexa-chrome.zip</a></p>
+          <h4>Download SlopVoid</h4>
+          <p>Click the button. A file named <code>slopvoid-chrome.zip</code> is saved to your Downloads folder.</p>
+          <p><a class="btn small" href="https://github.com/ryannapp12/truvexa/releases/latest/download/slopvoid-chrome.zip">Download slopvoid-chrome.zip</a></p>
           <p class="see"><b>You will see:</b> the download appear at the top right of the browser window.</p>
         </li>
         <li>
           <h4>Unzip the file</h4>
-          <p data-o="windows"><b>Windows.</b> Open your Downloads folder. Right-click <code>truvexa-chrome.zip</code>, choose <b>Extract All</b>, then click <b>Extract</b>.</p>
-          <p data-o="mac"><b>Mac.</b> Open your Downloads folder in Finder and double-click <code>truvexa-chrome.zip</code>.</p>
-          <p data-o="linux"><b>Linux.</b> Open your Downloads folder, right-click <code>truvexa-chrome.zip</code> and choose <b>Extract Here</b>.</p>
-          <p data-o="chromebook"><b>Chromebook.</b> Open the Files app, go to Downloads, right-click <code>truvexa-chrome.zip</code> and choose <b>Extract all</b>.</p>
-          <p class="see"><b>You will see:</b> an ordinary folder named <code>truvexa-chrome</code> next to the zip file.</p>
+          <p data-o="windows"><b>Windows.</b> Open your Downloads folder. Right-click <code>slopvoid-chrome.zip</code>, choose <b>Extract All</b>, then click <b>Extract</b>.</p>
+          <p data-o="mac"><b>Mac.</b> Open your Downloads folder in Finder and double-click <code>slopvoid-chrome.zip</code>.</p>
+          <p data-o="linux"><b>Linux.</b> Open your Downloads folder, right-click <code>slopvoid-chrome.zip</code> and choose <b>Extract Here</b>.</p>
+          <p data-o="chromebook"><b>Chromebook.</b> Open the Files app, go to Downloads, right-click <code>slopvoid-chrome.zip</code> and choose <b>Extract all</b>.</p>
+          <p class="see"><b>You will see:</b> an ordinary folder named <code>slopvoid-chrome</code> next to the zip file.</p>
         </li>
         <li>
           <h4>Put the folder somewhere it can stay</h4>
-          <p>Drag the <code>truvexa-chrome</code> folder into your Documents folder, or anywhere you will not tidy it away.</p>
-          <p class="see"><b>Why:</b> your browser reads Truvexa from this folder every time it starts. If the folder is moved or deleted later, Truvexa stops working.</p>
+          <p>Drag the <code>slopvoid-chrome</code> folder into your Documents folder, or anywhere you will not tidy it away.</p>
+          <p class="see"><b>Why:</b> your browser reads SlopVoid from this folder every time it starts. If the folder is moved or deleted later, SlopVoid stops working.</p>
         </li>
         <li>
           <h4>Open the Extensions page</h4>
@@ -144,36 +150,36 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
           <p class="see"><b>You will see:</b> new buttons appear. One of them says Load unpacked.</p>
         </li>
         <li>
-          <h4>Load the Truvexa folder</h4>
-          <p>Click <b>Load unpacked</b>. A file window opens. Find the <code>truvexa-chrome</code> folder, click it once so it is highlighted, then click
+          <h4>Load the SlopVoid folder</h4>
+          <p>Click <b>Load unpacked</b>. A file window opens. Find the <code>slopvoid-chrome</code> folder, click it once so it is highlighted, then click
             <span data-o="windows"><b>Select Folder</b><span class="osname"> on Windows</span></span><span data-o="mac"><b>Select</b><span class="osname"> on a Mac</span></span><span data-o="linux"><b>Select</b> or <b>Open</b><span class="osname"> on Linux</span></span><span data-o="chromebook"><b>Open</b><span class="osname"> on a Chromebook</span></span>.</p>
           <p>Pick the folder itself. Do not open it and pick a file inside.</p>
-          <p class="see"><b>You will see:</b> Truvexa in the list with its violet T icon, and a welcome tab opens.</p>
+          <p class="see"><b>You will see:</b> SlopVoid in the list with its black and lime ring icon, and a welcome tab opens.</p>
         </li>
         <li>
           <h4>Choose what happens to AI content</h4>
           <p>On the welcome tab, pick <b>Remove</b>, <b>Blur</b>, <b>Collapse</b> or <b>Just label it</b>. You can change this at any time.</p>
         </li>
         <li>
-          <h4>Pin Truvexa to your toolbar</h4>
-          <p data-b="any">Click the puzzle-piece icon near the top right of your browser, then click the pin next to Truvexa. In Edge it is an eye icon. In Opera, click the cube icon first.</p>
-          <p data-b="chrome brave">Click the puzzle-piece icon near the top right of your browser, then click the pin next to Truvexa.</p>
-          <p data-b="edge">Click the puzzle-piece icon near the top right of Edge, then click the eye icon next to Truvexa.</p>
-          <p data-b="opera">Click the cube icon near the top right of Opera, then click the pin next to Truvexa.</p>
-          <p data-b="vivaldi">Vivaldi shows the Truvexa icon to the right of the address bar by itself. If it is hidden, click the small extensions toggle there.</p>
-          <p class="see"><b>You will see:</b> the violet T icon in your toolbar. Click it to open Truvexa's settings.</p>
+          <h4>Pin SlopVoid to your toolbar</h4>
+          <p data-b="any">Click the puzzle-piece icon near the top right of your browser, then click the pin next to SlopVoid. In Edge it is an eye icon. In Opera, click the cube icon first.</p>
+          <p data-b="chrome brave">Click the puzzle-piece icon near the top right of your browser, then click the pin next to SlopVoid.</p>
+          <p data-b="edge">Click the puzzle-piece icon near the top right of Edge, then click the eye icon next to SlopVoid.</p>
+          <p data-b="opera">Click the cube icon near the top right of Opera, then click the pin next to SlopVoid.</p>
+          <p data-b="vivaldi">Vivaldi shows the SlopVoid icon to the right of the address bar by itself. If it is hidden, click the small extensions toggle there.</p>
+          <p class="see"><b>You will see:</b> the black and lime ring icon in your toolbar. Click it to open SlopVoid's settings.</p>
         </li>
         <li>
           <h4>Refresh the tabs you already had open</h4>
-          <p>Truvexa starts working in a tab the next time that tab loads. New tabs work straight away.</p>
+          <p>SlopVoid starts working in a tab the next time that tab loads. New tabs work straight away.</p>
         </li>
       </ol>
 
       <div class="callout">
-        <p><b>About the Developer mode notice.</b> Your browser may show a notice about Developer mode, or about extensions that did not come from its store. That is normal for any extension installed this way. It goes away once Truvexa is in the store.</p>
+        <p><b>About the Developer mode notice.</b> Your browser may show a notice about Developer mode, or about extensions that did not come from its store. That is normal for any extension installed this way. It goes away once SlopVoid is in the store.</p>
       </div>
       <div class="callout" data-o="chromebook">
-        <p><b>School or work Chromebook?</b> Many are locked so that Developer mode cannot be turned on. If the switch is missing or greyed out, Truvexa cannot be installed on that Chromebook until it is in the Chrome Web Store.</p>
+        <p><b>School or work Chromebook?</b> Many are locked so that Developer mode cannot be turned on. If the switch is missing or greyed out, SlopVoid cannot be installed on that Chromebook until it is in the Chrome Web Store.</p>
       </div>
     </div>
 
@@ -181,12 +187,12 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
     <div class="panel" id="panel-firefox">
       <span class="status soon">Temporary install only, for now</span>
       <h3>Firefox on a computer</h3>
-      <p>Firefox only keeps add-ons that come from Firefox Add-ons. Until Truvexa is listed there, Firefox can load it as a temporary add-on. It works, but <b>it is removed every time Firefox closes</b>, so you repeat steps 2 to 4 each time you open Firefox.</p>
+      <p>Firefox only keeps add-ons that come from Firefox Add-ons. Until SlopVoid is listed there, Firefox can load it as a temporary add-on. It works, but <b>it is removed every time Firefox closes</b>, so you repeat steps 2 to 4 each time you open Firefox.</p>
       <ol class="steps">
         <li>
-          <h4>Download Truvexa for Firefox</h4>
-          <p>A file named <code>truvexa-firefox.zip</code> is saved to your Downloads folder. Leave it zipped.</p>
-          <p><a class="btn small" href="https://github.com/ryannapp12/truvexa/releases/latest/download/truvexa-firefox.zip">Download truvexa-firefox.zip</a></p>
+          <h4>Download SlopVoid for Firefox</h4>
+          <p>A file named <code>slopvoid-firefox.zip</code> is saved to your Downloads folder. Leave it zipped.</p>
+          <p><a class="btn small" href="https://github.com/ryannapp12/truvexa/releases/latest/download/slopvoid-firefox.zip">Download slopvoid-firefox.zip</a></p>
         </li>
         <li>
           <h4>Open the debugging page</h4>
@@ -198,16 +204,16 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
         </li>
         <li>
           <h4>Load the file</h4>
-          <p>Click <b>Load Temporary Add-on</b>, then pick <code>truvexa-firefox.zip</code> from your Downloads folder.</p>
-          <p class="see"><b>You will see:</b> Truvexa listed under Temporary Extensions, and a welcome tab opens.</p>
+          <p>Click <b>Load Temporary Add-on</b>, then pick <code>slopvoid-firefox.zip</code> from your Downloads folder.</p>
+          <p class="see"><b>You will see:</b> SlopVoid listed under Temporary Extensions, and a welcome tab opens.</p>
         </li>
         <li>
           <h4>Pin it and refresh your tabs</h4>
-          <p>Click the puzzle-piece icon in the toolbar, click the gear next to Truvexa and choose <b>Pin to Toolbar</b>. Then refresh any tabs that were already open.</p>
+          <p>Click the puzzle-piece icon in the toolbar, click the gear next to SlopVoid and choose <b>Pin to Toolbar</b>. Then refresh any tabs that were already open.</p>
         </li>
       </ol>
       <div class="callout warn">
-        <p><b>Good to know.</b> The Firefox version has had less testing than the Chrome one. If nothing gets flagged, open <code>about:addons</code>, click Truvexa, open <b>Permissions</b> and switch on access to all websites. If something else is wrong, <a href="https://github.com/ryannapp12/truvexa/issues">tell us</a>.</p>
+        <p><b>Good to know.</b> The Firefox version has had less testing than the Chrome one. If nothing gets flagged, open <code>about:addons</code>, click SlopVoid, open <b>Permissions</b> and switch on access to all websites. If something else is wrong, <a href="https://github.com/ryannapp12/truvexa/issues">tell us</a>.</p>
       </div>
     </div>
 
@@ -215,30 +221,30 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
     <div class="panel" id="panel-apple">
       <span class="status soon">Not available yet</span>
       <h3>Safari on iPhone, iPad and Mac</h3>
-      <p><b>iPhone and iPad.</b> A Safari version of Truvexa is built. Apple only allows Safari extensions to be installed from the App Store, so it cannot be installed from this page. It arrives when the App Store listing is approved.</p>
+      <p><b>iPhone and iPad.</b> A Safari version of SlopVoid is built. Apple only allows Safari extensions to be installed from the App Store, so it cannot be installed from this page. It arrives when the App Store listing is approved.</p>
       <p><b>Other browsers on iPhone and iPad.</b> Chrome, Firefox and Edge on an iPhone cannot run extensions at all. Apple does not allow it. Safari will be the only way.</p>
-      <p><b>Safari on a Mac.</b> Not available yet. On your Mac you can use Truvexa today in Chrome, Edge, Brave, Opera or Vivaldi. Pick one of those above.</p>
+      <p><b>Safari on a Mac.</b> Not available yet. On your Mac you can use SlopVoid today in Chrome, Edge, Brave, Opera or Vivaldi. Pick one of those above.</p>
     </div>
 
     <!-- Android -->
     <div class="panel" id="panel-android">
       <span class="status soon">Not available yet</span>
       <h3>Android phones and tablets</h3>
-      <p><b>Firefox for Android.</b> Truvexa is built for it. Firefox for Android only installs add-ons from Firefox Add-ons, so it cannot be installed from this page. It arrives when that listing is approved.</p>
+      <p><b>Firefox for Android.</b> SlopVoid is built for it. Firefox for Android only installs add-ons from Firefox Add-ons, so it cannot be installed from this page. It arrives when that listing is approved.</p>
       <p><b>Chrome on Android.</b> Chrome on Android cannot run extensions. Google does not allow it.</p>
-      <p>On a computer you can install Truvexa today. Open this page there.</p>
+      <p>On a computer you can install SlopVoid today. Open this page there.</p>
     </div>
 
     <div class="grid c2 gap-4">
       <div class="card">
         <span class="tag">Coming to the stores</span>
         <h3>One-click install is on its way</h3>
-        <p>Truvexa is headed for the Chrome Web Store, Microsoft Edge Add-ons, Firefox Add-ons and the App Store. Each store reviews it first. Once a listing is approved, the button at the top of this page becomes a one-click install for that browser, and updates happen by themselves.</p>
+        <p>SlopVoid is headed for the Chrome Web Store, Microsoft Edge Add-ons, Firefox Add-ons and the App Store. Each store reviews it first. Once a listing is approved, the button at the top of this page becomes a one-click install for that browser, and updates happen by themselves.</p>
       </div>
       <div class="card">
         <span class="tag">Phone apps</span>
         <h3>Instagram, TikTok and other apps</h3>
-        <p>Truvexa works on websites, in a browser. It cannot change what you see inside the Instagram, Facebook, TikTok, YouTube, X or Reddit apps. No extension can. To use Truvexa with those services, open their websites in a browser that has Truvexa installed.</p>
+        <p>SlopVoid works on websites, in a browser. It cannot change what you see inside the Instagram, Facebook, TikTok, YouTube, X or Reddit apps. No extension can. To use SlopVoid with those services, open their websites in a browser that has SlopVoid installed.</p>
       </div>
     </div>
   </section>
@@ -246,7 +252,7 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
   <!-- ===================================================== USE -->
   <section id="use">
     <h2>How to use it</h2>
-    <p class="intro">Click the violet T icon in your toolbar to open Truvexa. Everything is on one small panel.</p>
+    <p class="intro">Click the black and lime ring icon in your toolbar to open SlopVoid. Everything is on one small panel.</p>
 
     <div class="split">
       <div>
@@ -255,13 +261,13 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
           <div class="card"><h3>Label</h3><p>The post stays as it is. A small label says it was flagged and why.</p></div>
           <div class="card"><h3>Blur</h3><p>The post is blurred and videos are paused. Click the label to see it.</p></div>
           <div class="card"><h3>Collapse</h3><p>The post shrinks to a single line. Click it to open the post.</p></div>
-          <div class="card"><h3>Remove</h3><p>The post is taken out of your feed. Nothing marks where it was. In full-screen video feeds such as Reels, Shorts and TikTok, Truvexa skips to the next video instead.</p></div>
+          <div class="card"><h3>Remove</h3><p>The post is taken out of your feed. Nothing marks where it was. In full-screen video feeds such as Reels, Shorts and TikTok, SlopVoid skips to the next video instead.</p></div>
         </div>
-        <p class="gap-4">Remove hides mistakes too, because there is nothing left to click. Truvexa's panel shows how many items were removed from the page you are on. If you want to check its work, use Blur for a few days first.</p>
+        <p class="gap-4">Remove hides mistakes too, because there is nothing left to click. SlopVoid's panel shows how many items were removed from the page you are on. If you want to check its work, use Blur for a few days first.</p>
       </div>
       <figure class="popup">
-        <img src="img/popup.png" width="348" height="928" alt="Truvexa's settings panel. It shows the site name, how many posts were flagged, four buttons for Label, Blur, Collapse and Remove, and switches for each kind of evidence.">
-        <figcaption>Truvexa's panel. Click the T icon in your toolbar to open it.</figcaption>
+        <img src="img/popup.png" width="348" height="928" alt="SlopVoid's settings panel. It shows the site name, how many posts were flagged, four buttons for Label, Blur, Collapse and Remove, and switches for each kind of evidence.">
+        <figcaption>SlopVoid's panel. Click the T icon in your toolbar to open it.</figcaption>
       </figure>
     </div>
 
@@ -272,7 +278,7 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
         <tbody>
           <tr><td><span class="badge sure">AI-generated</span></td><td>Strong evidence. The site itself labelled the post as AI, the image file says an AI tool made it, or two different kinds of evidence agree.</td></tr>
           <tr><td><span class="badge">Likely AI</span></td><td>The person who posted it said so, with a tag such as #aiart or a caption such as "AI video" or "made with Sora".</td></tr>
-          <tr><td><span class="badge maybe">Possibly AI</span></td><td>A hint, such as the writing style, an account that calls itself AI, or the visual check. Truvexa only adds this label. It never blurs or removes on a hint alone.</td></tr>
+          <tr><td><span class="badge maybe">Possibly AI</span></td><td>A hint, such as the writing style, an account that calls itself AI, or the visual check. SlopVoid only adds this label. It never blurs or removes on a hint alone.</td></tr>
         </tbody>
       </table>
     </div>
@@ -280,9 +286,9 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
 
     <h3 class="gap-6">Other controls</h3>
     <ul>
-      <li><b>Pause on this site.</b> Turns Truvexa off for the website you are on and leaves it on everywhere else. Click again to resume.</li>
-      <li><b>On switch.</b> Turns Truvexa off everywhere.</li>
-      <li><b>What counts as evidence.</b> Switch off any kind of evidence you do not want Truvexa to act on. If the writing-style guess annoys you, this is where to turn it off.</li>
+      <li><b>Pause on this site.</b> Turns SlopVoid off for the website you are on and leaves it on everywhere else. Click again to resume.</li>
+      <li><b>On switch.</b> Turns SlopVoid off everywhere.</li>
+      <li><b>What counts as evidence.</b> Switch off any kind of evidence you do not want SlopVoid to act on. If the writing-style guess annoys you, this is where to turn it off.</li>
       <li><b>Rescan page.</b> Checks the current page again.</li>
     </ul>
   </section>
@@ -290,24 +296,24 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
   <!-- ===================================================== HOW -->
   <section id="how">
     <h2>How it decides</h2>
-    <p class="intro">Truvexa acts on evidence it can point to, tells you which evidence it found, and gets more confident when different kinds of evidence agree.</p>
+    <p class="intro">SlopVoid acts on evidence it can point to, tells you which evidence it found, and gets more confident when different kinds of evidence agree.</p>
     <div class="grid c2">
-      <div class="card"><span class="tag">Most reliable</span><h3>Labels the site added</h3><p>Instagram, Facebook, TikTok, YouTube and X mark some posts as AI, with wording such as "AI info", "AI-generated", "Made with AI" or "Altered or synthetic content". Truvexa reads those marks and acts on them.</p></div>
-      <div class="card"><span class="tag">Most reliable</span><h3>Proof inside the image file</h3><p>Many AI tools stamp their images with Content Credentials, or leave the name of the generator and its settings inside the file. Truvexa reads the file and finds them.</p></div>
+      <div class="card"><span class="tag">Most reliable</span><h3>Labels the site added</h3><p>Instagram, Facebook, TikTok, YouTube and X mark some posts as AI, with wording such as "AI info", "AI-generated", "Made with AI" or "Altered or synthetic content". SlopVoid reads those marks and acts on them.</p></div>
+      <div class="card"><span class="tag">Most reliable</span><h3>Proof inside the image file</h3><p>Many AI tools stamp their images with Content Credentials, or leave the name of the generator and its settings inside the file. SlopVoid reads the file and finds them.</p></div>
       <div class="card"><span class="tag">Reliable</span><h3>Known AI image hosts</h3><p>An image served straight from an AI image generator's own servers is flagged.</p></div>
       <div class="card"><span class="tag">Good</span><h3>Tags from the creator</h3><p>Posts their creators tagged with things like #aiart, #midjourney or #sora. The person who posted it said so.</p></div>
       <div class="card"><span class="tag">Good</span><h3>What the post says</h3><p>Captions and titles that describe their own picture or video as AI, such as "AI video", "AI-generated" or "made with Sora". Posts that only talk about AI, with no picture or video, are left alone. On X, a Community Note saying the media is AI-generated counts as strong evidence.</p></div>
-      <div class="card"><span class="tag low">Hint</span><h3>Who posted it</h3><p>Accounts that call themselves AI in their name, and accounts whose posts keep getting AI labels from the site. Truvexa remembers those accounts on your device only. A hint alone never blurs or removes anything. A hint together with other evidence does.</p></div>
-      <div class="card"><span class="tag">New</span><h3>Seen before</h3><p>When a site labels a picture or video as AI, Truvexa keeps a fingerprint of it: a short number worked out from its light and dark patches. When the same picture or clip turns up again without the label, on that site or a different one, Truvexa recognises it and says where it was labelled. It still matches after the copy has been shrunk, recompressed or watermarked. It does not match a copy that was cropped or had borders added. Fingerprints stay on your device.</p></div>
-      <div class="card"><span class="tag low">Beta, off by default</span><h3>Visual check</h3><p>Looks at the picture or video frame itself with a small vision model that runs inside your browser. It catches many AI pictures that carry no label at all, misses others, and is occasionally wrong about a real photo. So it only ever adds a "Possibly AI" label, unless other evidence agrees. Switch it on in the Truvexa panel. Chrome, Edge and Brave on a computer only, for now.</p></div>
-      <div class="card"><span class="tag low">Least reliable</span><h3>Writing style</h3><p>Text that reads like unedited AI writing. This is a guess, people write this way too, and Truvexa marks it as a guess. You can switch it off.</p></div>
-      <div class="card"><span class="tag">Private</span><h3>All on your device</h3><p>The checking happens inside your browser, the visual check included: its model is part of the download and runs on your computer. Truvexa does not send pages, pictures or anything else to a server to be analysed.</p></div>
+      <div class="card"><span class="tag low">Hint</span><h3>Who posted it</h3><p>Accounts that call themselves AI in their name, and accounts whose posts keep getting AI labels from the site. SlopVoid remembers those accounts on your device only. A hint alone never blurs or removes anything. A hint together with other evidence does.</p></div>
+      <div class="card"><span class="tag">New</span><h3>Seen before</h3><p>When a site labels a picture or video as AI, SlopVoid keeps a fingerprint of it: a short number worked out from its light and dark patches. When the same picture or clip turns up again without the label, on that site or a different one, SlopVoid recognises it and says where it was labelled. It still matches after the copy has been shrunk, recompressed or watermarked. It does not match a copy that was cropped or had borders added. Fingerprints stay on your device.</p></div>
+      <div class="card"><span class="tag low">Beta, off by default</span><h3>Visual check</h3><p>Looks at the picture or video frame itself with a small vision model that runs inside your browser. It catches many AI pictures that carry no label at all, misses others, and is occasionally wrong about a real photo. So it only ever adds a "Possibly AI" label, unless other evidence agrees. Switch it on in the SlopVoid panel. Chrome, Edge and Brave on a computer only, for now.</p></div>
+      <div class="card"><span class="tag low">Least reliable</span><h3>Writing style</h3><p>Text that reads like unedited AI writing. This is a guess, people write this way too, and SlopVoid marks it as a guess. You can switch it off.</p></div>
+      <div class="card"><span class="tag">Private</span><h3>All on your device</h3><p>The checking happens inside your browser, the visual check included: its model is part of the download and runs on your computer. SlopVoid does not send pages, pictures or anything else to a server to be analysed.</p></div>
     </div>
 
     <h3 class="gap-6">What it cannot do</h3>
     <ul>
-      <li><b>It cannot be sure by looking.</b> With the visual check off, Truvexa does not inspect pictures at all, so an AI post that nobody labelled and that carries no trace of how it was made gets through. With the visual check on, it catches many of those, not all, and it can mislabel a real photo. No tool can do this reliably, and Truvexa does not pretend to.</li>
-      <li><b>Most social sites strip the proof from image files.</b> So on Instagram, Facebook, TikTok, X and Reddit, Truvexa depends on the site's own label and on what the creator wrote: tags, captions and account names. The file check helps most on blogs, news sites and forums.</li>
+      <li><b>It cannot be sure by looking.</b> With the visual check off, SlopVoid does not inspect pictures at all, so an AI post that nobody labelled and that carries no trace of how it was made gets through. With the visual check on, it catches many of those, not all, and it can mislabel a real photo. No tool can do this reliably, and SlopVoid does not pretend to.</li>
+      <li><b>Most social sites strip the proof from image files.</b> So on Instagram, Facebook, TikTok, X and Reddit, SlopVoid depends on the site's own label and on what the creator wrote: tags, captions and account names. The file check helps most on blogs, news sites and forums.</li>
       <li><b>Tags and captions are sometimes wrong.</b> A video about AI tools can carry an AI hashtag, or say "AI video" in its title, without being AI-made. It will be marked "Likely AI". Click the label to see it.</li>
       <li><b>It does not work inside phone apps.</b> Only on websites, in a browser.</li>
     </ul>
@@ -315,7 +321,7 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
     <h3 class="gap-6" id="sites">Where it works</h3>
     <div class="tablewrap">
       <table class="table">
-        <thead><tr><th scope="col">Site</th><th scope="col">What Truvexa acts on there</th></tr></thead>
+        <thead><tr><th scope="col">Site</th><th scope="col">What SlopVoid acts on there</th></tr></thead>
         <tbody>
           <tr><td>Instagram</td><td>The "AI info" and "AI content" labels, creator hashtags and captions. Works in the feed and in Reels.</td></tr>
           <tr><td>Facebook</td><td>The "AI info" and "AI content" labels, creator hashtags and captions.</td></tr>
@@ -327,7 +333,7 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
         </tbody>
       </table>
     </div>
-    <p class="gap-4">Sites change their pages often. If Truvexa stops catching labelled posts on a site, <a href="https://github.com/ryannapp12/truvexa/issues">report it</a> and it will be fixed.</p>
+    <p class="gap-4">Sites change their pages often. If SlopVoid stops catching labelled posts on a site, <a href="https://github.com/ryannapp12/truvexa/issues">report it</a> and it will be fixed.</p>
   </section>
 
   <!-- ===================================================== HELP -->
@@ -335,18 +341,18 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
     <h2>Help</h2>
     <p class="intro">Updating, removing, and fixing the common problems.</p>
 
-    <h3>Updating Truvexa</h3>
-    <p>Until Truvexa is in the stores it does not update itself. To get a new version:</p>
+    <h3>Updating SlopVoid</h3>
+    <p>Until SlopVoid is in the stores it does not update itself. To get a new version:</p>
     <ol>
       <li>Download the zip file again from this page and unzip it.</li>
-      <li>Replace your old <code>truvexa-chrome</code> folder with the new one. Keep it in the same place with the same name.</li>
-      <li>Click the Truvexa icon in your toolbar. It notices the new files and switches to them by itself.</li>
+      <li>Replace your old <code>slopvoid-chrome</code> folder with the new one. Keep it in the same place with the same name.</li>
+      <li>Click the SlopVoid icon in your toolbar. It notices the new files and switches to them by itself.</li>
     </ol>
-    <p>If nothing changes, open the Extensions page and click the round reload arrow on the Truvexa card. In Firefox, load the new file again from the debugging page.</p>
+    <p>If nothing changes, open the Extensions page and click the round reload arrow on the SlopVoid card. In Firefox, load the new file again from the debugging page.</p>
     <p>Your settings are kept.</p>
 
-    <h3 class="gap-6">Removing Truvexa</h3>
-    <p>Open the Extensions page, find Truvexa and click <b>Remove</b>. Then delete the <code>truvexa-chrome</code> folder. Nothing else is left behind.</p>
+    <h3 class="gap-6">Removing SlopVoid</h3>
+    <p>Open the Extensions page, find SlopVoid and click <b>Remove</b>. Then delete the <code>slopvoid-chrome</code> folder. Nothing else is left behind.</p>
 
     <h3 class="gap-6">Fixing problems</h3>
     <details>
@@ -354,9 +360,9 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
       <div>
         <ul>
           <li>Refresh the tab. That fixes most cases.</li>
-          <li>Click the Truvexa icon. Check the switch at the top says On and the site is not paused.</li>
-          <li>Check the post really has an AI label, an AI hashtag or a caption that says it is AI. Truvexa cannot catch AI content that nobody labelled or described.</li>
-          <li>On the Extensions page, check the switch on the Truvexa card is on.</li>
+          <li>Click the SlopVoid icon. Check the switch at the top says On and the site is not paused.</li>
+          <li>Check the post really has an AI label, an AI hashtag or a caption that says it is AI. SlopVoid cannot catch AI content that nobody labelled or described.</li>
+          <li>On the Extensions page, check the switch on the SlopVoid card is on.</li>
         </ul>
       </div>
     </details>
@@ -364,54 +370,54 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
       <summary>"Manifest file is missing or unreadable"</summary>
       <div>
         <p>The browser was pointed at the wrong thing. This happens when you pick the zip file, or a folder one level too high or too low.</p>
-        <p>Unzip the download first. Then click Load unpacked and pick the <code>truvexa-chrome</code> folder itself. The right folder is the one that has a file named <code>manifest.json</code> directly inside it.</p>
+        <p>Unzip the download first. Then click Load unpacked and pick the <code>slopvoid-chrome</code> folder itself. The right folder is the one that has a file named <code>manifest.json</code> directly inside it.</p>
       </div>
     </details>
     <details>
       <summary>My browser warns me about Developer mode</summary>
-      <div><p>That is normal for any extension installed by hand. It is your browser reminding you that Truvexa did not come from its store. You can close the notice. It stops appearing once Truvexa is installed from the store.</p></div>
+      <div><p>That is normal for any extension installed by hand. It is your browser reminding you that SlopVoid did not come from its store. You can close the notice. It stops appearing once SlopVoid is installed from the store.</p></div>
     </details>
     <details>
       <summary>I cannot find the Load unpacked button</summary>
       <div><p>It only appears after Developer mode is turned on. In Chrome, Brave, Opera and Vivaldi the switch is in the top right corner of the Extensions page. In Edge it is in the menu on the left. On a school or work computer the switch may be blocked by whoever manages it.</p></div>
     </details>
     <details>
-      <summary>Truvexa stopped working or disappeared</summary>
-      <div><p>The <code>truvexa-chrome</code> folder was probably moved, renamed or deleted. Put it back, or download it again, then open the Extensions page and load it again with Load unpacked. In Firefox, a temporary add-on is removed whenever Firefox closes.</p></div>
+      <summary>SlopVoid stopped working or disappeared</summary>
+      <div><p>The <code>slopvoid-chrome</code> folder was probably moved, renamed or deleted. Put it back, or download it again, then open the Extensions page and load it again with Load unpacked. In Firefox, a temporary add-on is removed whenever Firefox closes.</p></div>
     </details>
     <details>
       <summary>Something was flagged that is not AI</summary>
-      <div><p>Click the label to show the post. The label says what the evidence was. If it was a hashtag, a caption or the writing-style guess and you would rather not use that evidence, click the Truvexa icon and switch it off under "What counts as evidence".</p></div>
+      <div><p>Click the label to show the post. The label says what the evidence was. If it was a hashtag, a caption or the writing-style guess and you would rather not use that evidence, click the SlopVoid icon and switch it off under "What counts as evidence".</p></div>
     </details>
     <details>
-      <summary>A site looks broken with Truvexa on</summary>
-      <div><p>Click the Truvexa icon and choose <b>Pause on this site</b>. Then please <a href="https://github.com/ryannapp12/truvexa/issues">report the site</a> so it can be fixed.</p></div>
+      <summary>A site looks broken with SlopVoid on</summary>
+      <div><p>Click the SlopVoid icon and choose <b>Pause on this site</b>. Then please <a href="https://github.com/ryannapp12/truvexa/issues">report the site</a> so it can be fixed.</p></div>
     </details>
 
     <h3 class="gap-6" id="faq">Questions</h3>
     <details>
       <summary>Is it free?</summary>
-      <div><p>Yes. Truvexa is free to download and use. There is no account and no sign-up.</p></div>
+      <div><p>Yes. SlopVoid is free to download and use. There is no account and no sign-up.</p></div>
     </details>
     <details>
       <summary>Does it work in the Instagram or TikTok app?</summary>
-      <div><p>No. Browser extensions cannot change phone apps. Truvexa works on the websites of those services, opened in a browser on a computer.</p></div>
+      <div><p>No. Browser extensions cannot change phone apps. SlopVoid works on the websites of those services, opened in a browser on a computer.</p></div>
     </details>
     <details>
       <summary>Why did an AI post get through?</summary>
-      <div><p>Because nothing marked it as AI. Truvexa acts on labels, tags and proof inside files. An AI video that nobody labelled looks like any other video to it.</p></div>
+      <div><p>Because nothing marked it as AI. SlopVoid acts on labels, tags and proof inside files. An AI video that nobody labelled looks like any other video to it.</p></div>
     </details>
     <details>
-      <summary>The browser says Truvexa can "read and change all your data on all websites". Why?</summary>
-      <div><p>AI content can show up on any website, so Truvexa has to be able to look at any page and hide what it flags. That is what the permission means. Truvexa reads pages only inside your browser. It never sends what it reads anywhere, and it has no server to send it to.</p></div>
+      <summary>The browser says SlopVoid can "read and change all your data on all websites". Why?</summary>
+      <div><p>AI content can show up on any website, so SlopVoid has to be able to look at any page and hide what it flags. That is what the permission means. SlopVoid reads pages only inside your browser. It never sends what it reads anywhere, and it has no server to send it to.</p></div>
     </details>
     <details>
-      <summary>Does Truvexa collect anything about me?</summary>
+      <summary>Does SlopVoid collect anything about me?</summary>
       <div><p>No. There is no account, no analytics and no tracking. The only thing saved is your settings, and they are saved in your own browser. See the <a href="privacy.html">privacy policy</a>.</p></div>
     </details>
     <details>
       <summary>Can I get AI posts back after choosing Remove?</summary>
-      <div><p>Yes. Click the Truvexa icon and choose Label, Blur or Collapse. The posts come back straight away.</p></div>
+      <div><p>Yes. Click the SlopVoid icon and choose Label, Blur or Collapse. The posts come back straight away.</p></div>
     </details>
 
     <div class="callout gap-5">
@@ -423,12 +429,18 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
   <section id="privacy">
     <h2>Private by design</h2>
     <div class="grid c4 gap-4">
-      <div class="card"><h3>On your device</h3><p>Everything Truvexa does happens inside your browser.</p></div>
-      <div class="card"><h3>Nothing sent</h3><p>No page, picture or address is sent anywhere. Truvexa has no servers.</p></div>
+      <div class="card"><h3>On your device</h3><p>Everything SlopVoid does happens inside your browser.</p></div>
+      <div class="card"><h3>Nothing sent</h3><p>No page, picture or address is sent anywhere. SlopVoid has no servers.</p></div>
       <div class="card"><h3>No account</h3><p>Nothing to sign up for and nothing to log in to.</p></div>
       <div class="card"><h3>No analytics</h3><p>No tracking, no usage statistics, no ads.</p></div>
     </div>
     <p class="gap-4">Read the full <a href="privacy.html">privacy policy</a>. It is short.</p>
+  </section>
+
+  <section class="closing" aria-labelledby="closing-title">
+    <h2 id="closing-title">Send AI slop into the void.</h2>
+    <p>Less AI. More humanity. Free, private and yours to control.</p>
+    <p><a class="btn" href="#install">Add it to your browser</a></p>
   </section>
 
 </div>
@@ -436,21 +448,21 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
 
 <footer>
   <div class="wrap">
-    <a class="brand" href="./" aria-label="Truvexa home"><!--logo--><svg class="logo" viewBox="0 0 561.7 84" aria-hidden="true" focusable="false"><path fill="#9175FF" d="M0 0L120 0L98 24L77 24L77 84L43 84L43 24L22 24Z"/><path fill="#6040D9" d="M77 24L77 38L43 67L43 53Z"/><path fill="currentColor" d="M164.61 80Q159.24 80 156.09 76.83Q152.95 73.66 152.95 68.27L152.95 32.09L137 32.09L137 21.89L152.95 21.89L152.95 2.56L165.1 2.56L165.1 21.89L182.55 21.89L182.55 32.09L165.1 32.09L165.1 66.25Q165.1 69.79 168.48 69.79L180.55 69.79L180.55 80ZM195.87 80L195.87 21.89L207.78 21.89L207.78 28.69L209.65 28.69Q211.08 25.04 214.17 23.35Q217.26 21.65 221.89 21.65L228.85 21.65L228.85 32.55L221.45 32.55Q215.49 32.55 211.75 35.8Q208.01 39.03 208.01 45.82L208.01 80ZM262.81 81.03Q256.22 81.03 251.05 78.09Q245.87 75.14 242.93 69.7Q239.99 64.26 239.99 56.81L239.99 21.89L252.14 21.89L252.14 55.88Q252.14 63.43 255.91 67.04Q259.66 70.67 266.34 70.67Q273.88 70.67 278.4 65.66Q282.92 60.67 282.92 51.24L282.92 21.89L295.07 21.89L295.07 80L283.15 80L283.15 71.3L281.28 71.3Q279.61 74.83 275.39 77.94Q271.17 81.03 262.81 81.03ZM325.53 80L305.89 21.89L318.81 21.89L334.25 71.04L336.12 71.04L351.55 21.89L364.47 21.89L344.83 80ZM399.93 81.65Q391.15 81.65 384.53 77.94Q377.9 74.22 374.2 67.46Q370.51 60.68 370.51 51.64L370.51 50.23Q370.51 41.15 374.17 34.4Q377.83 27.67 384.38 23.95Q390.91 20.23 399.48 20.23Q407.89 20.23 414.21 23.9Q420.51 27.57 424.05 34.19Q427.59 40.81 427.59 49.7L427.59 54.32L382.81 54.32Q383.09 61.98 388.02 66.49Q392.94 70.98 400.23 70.98Q407.1 70.98 410.57 67.94Q414.04 64.9 415.86 60.88L425.99 66.03Q424.29 69.38 421.17 73.03Q418.04 76.66 412.93 79.15Q407.82 81.65 399.93 81.65ZM382.92 44.95L415.26 44.95Q414.78 38.41 410.5 34.65Q406.22 30.9 399.41 30.9Q392.48 30.9 388.2 34.65Q383.91 38.41 382.92 44.95ZM432.59 80L454.77 50.62L433.03 21.89L447.33 21.89L462.56 42.76L464.44 42.76L479.67 21.89L493.97 21.89L472.23 50.62L494.41 80L479.92 80L464.44 58.64L462.56 58.64L447.08 80ZM523.34 81.65Q517.17 81.65 512.24 79.5Q507.31 77.37 504.43 73.24Q501.56 69.11 501.56 63.22Q501.56 57.28 504.43 53.31Q507.31 49.34 512.33 47.34Q517.36 45.34 523.72 45.34L541.5 45.34L541.5 41.58Q541.5 36.47 538.41 33.38Q535.32 30.29 528.96 30.29Q522.72 30.29 519.4 33.24Q516.09 36.19 515.01 40.98L503.72 37.28Q505.14 32.6 508.24 28.76Q511.34 24.92 516.54 22.58Q521.73 20.23 529.11 20.23Q540.43 20.23 546.9 25.97Q553.35 31.71 553.35 42.39L553.35 66.34Q553.35 69.88 556.66 69.88L561.66 69.88L561.66 80L552.57 80Q548.45 80 545.87 77.86Q543.29 75.72 543.29 72.09L543.29 71.73L541.41 71.73Q540.57 73.55 538.65 75.92Q536.72 78.28 533.07 79.96Q529.4 81.65 523.34 81.65ZM525.21 71.6Q532.44 71.6 536.97 67.41Q541.5 63.23 541.5 55.96L541.5 54.7L524.46 54.7Q519.63 54.7 516.66 56.78Q513.71 58.87 513.71 62.87Q513.71 66.88 516.78 69.24Q519.86 71.6 525.21 71.6Z"/></svg><!--/logo--></a>
+    <a class="brand" href="./" aria-label="SlopVoid home"><!--logo--><svg class="logo" viewBox="0 0 573.5 100" aria-hidden="true" focusable="false"><path class="logo-mark" d="M80.46 10.35A50 50 0 0 0 10.35 80.46L31.28 59.52A21 21 0 0 1 59.52 31.28ZM89.65 19.54A50 50 0 0 1 19.54 89.65L40.48 68.72A21 21 0 0 0 68.72 40.48Z"/><path class="logo-word" d="M151.04 77.5Q140.66 77.5 134.03 73Q127.39 68.51 126 60.16L138.41 56.95Q139.16 60.7 140.93 62.84Q142.69 64.98 145.31 65.89Q147.94 66.8 151.04 66.8Q155.75 66.8 157.99 65.14Q160.24 63.48 160.24 61.02Q160.24 58.56 158.1 57.22Q155.96 55.88 151.25 55.03L148.26 54.49Q142.69 53.42 138.09 51.55Q133.49 49.68 130.71 46.36Q127.93 43.04 127.93 37.8Q127.93 29.88 133.7 25.66Q139.48 21.43 148.9 21.43Q157.78 21.43 163.66 25.39Q169.55 29.35 171.37 35.77L158.85 39.62Q157.99 35.55 155.37 33.84Q152.75 32.13 148.9 32.13Q145.05 32.13 143.01 33.47Q140.98 34.8 140.98 37.16Q140.98 39.73 143.12 40.96Q145.26 42.19 148.9 42.83L151.89 43.37Q157.89 44.44 162.75 46.2Q167.62 47.97 170.46 51.23Q173.29 54.49 173.29 60.06Q173.29 68.4 167.25 72.95Q161.2 77.5 151.04 77.5ZM183.78 76L183.78 1.1L197.26 1.1L197.26 76ZM236.21 77.5Q228.29 77.5 221.98 74.29Q215.67 71.08 212.03 64.98Q208.39 58.88 208.39 50.32L208.39 48.61Q208.39 40.05 212.03 33.95Q215.67 27.85 221.98 24.64Q228.29 21.43 236.21 21.43Q244.13 21.43 250.44 24.64Q256.75 27.85 260.39 33.95Q264.03 40.05 264.03 48.61L264.03 50.32Q264.03 58.88 260.39 64.98Q256.75 71.08 250.44 74.29Q244.13 77.5 236.21 77.5ZM236.21 65.51Q242.42 65.51 246.48 61.5Q250.55 57.49 250.55 50L250.55 48.93Q250.55 41.44 246.54 37.43Q242.52 33.41 236.21 33.41Q230 33.41 225.94 37.43Q221.87 41.44 221.87 48.93L221.87 50Q221.87 57.49 225.94 61.5Q230 65.51 236.21 65.51ZM275.16 97.4L275.16 22.93L288.43 22.93L288.43 29.35L290.35 29.35Q292.17 26.24 296.02 23.84Q299.88 21.43 307.04 21.43Q313.46 21.43 318.92 24.59Q324.38 27.74 327.69 33.84Q331.01 39.94 331.01 48.61L331.01 50.32Q331.01 58.99 327.69 65.09Q324.38 71.19 318.92 74.34Q313.46 77.5 307.04 77.5Q302.23 77.5 298.97 76.37Q295.7 75.25 293.72 73.49Q291.74 71.72 290.57 69.9L288.64 69.9L288.64 97.4ZM302.98 65.73Q309.29 65.73 313.41 61.72Q317.53 57.7 317.53 50L317.53 48.93Q317.53 41.23 313.36 37.21Q309.18 33.2 302.98 33.2Q296.77 33.2 292.6 37.21Q288.43 41.23 288.43 48.93L288.43 50Q288.43 57.7 292.6 61.72Q296.77 65.73 302.98 65.73ZM351.77 76L334.86 22.93L349.2 22.93L361.51 66.16L363.43 66.16L375.74 22.93L390.08 22.93L373.17 76ZM421.75 77.5Q413.83 77.5 407.52 74.29Q401.2 71.08 397.57 64.98Q393.93 58.88 393.93 50.32L393.93 48.61Q393.93 40.05 397.57 33.95Q401.2 27.85 407.52 24.64Q413.83 21.43 421.75 21.43Q429.67 21.43 435.98 24.64Q442.29 27.85 445.93 33.95Q449.57 40.05 449.57 48.61L449.57 50.32Q449.57 58.88 445.93 64.98Q442.29 71.08 435.98 74.29Q429.67 77.5 421.75 77.5ZM421.75 65.51Q427.95 65.51 432.02 61.5Q436.09 57.49 436.09 50L436.09 48.93Q436.09 41.44 432.07 37.43Q428.06 33.41 421.75 33.41Q415.54 33.41 411.48 37.43Q407.41 41.44 407.41 48.93L407.41 50Q407.41 57.49 411.48 61.5Q415.54 65.51 421.75 65.51ZM460.7 76L460.7 22.93L474.18 22.93L474.18 76ZM467.44 16.72Q463.8 16.72 461.28 14.37Q458.77 12.01 458.77 8.16Q458.77 4.31 461.28 1.96Q463.8 -0.4 467.44 -0.4Q471.18 -0.4 473.64 1.96Q476.1 4.31 476.1 8.16Q476.1 12.01 473.64 14.37Q471.18 16.72 467.44 16.72ZM509.27 77.5Q502.96 77.5 497.45 74.34Q491.94 71.19 488.62 65.09Q485.31 58.99 485.31 50.32L485.31 48.61Q485.31 39.94 488.62 33.84Q491.94 27.74 497.4 24.59Q502.85 21.43 509.27 21.43Q514.09 21.43 517.35 22.55Q520.62 23.68 522.65 25.39Q524.68 27.1 525.75 29.03L527.68 29.03L527.68 1.1L541.16 1.1L541.16 76L527.89 76L527.89 69.58L525.97 69.58Q524.15 72.58 520.35 75.04Q516.55 77.5 509.27 77.5ZM513.34 65.73Q519.55 65.73 523.72 61.72Q527.89 57.7 527.89 50L527.89 48.93Q527.89 41.23 523.77 37.21Q519.65 33.2 513.34 33.2Q507.13 33.2 502.96 37.21Q498.79 41.23 498.79 48.93L498.79 50Q498.79 57.7 502.96 61.72Q507.13 65.73 513.34 65.73Z"/><path class="logo-dot" d="M563.36 77.5Q559.03 77.5 556.09 74.64Q553.14 71.77 553.14 67.31Q553.14 62.84 556.09 60Q559.03 57.17 563.36 57.17Q567.7 57.17 570.59 60.02Q573.47 62.89 573.47 67.35Q573.47 71.83 570.59 74.66Q567.7 77.5 563.36 77.5Z"/></svg><!--/logo--></a>
     <nav aria-label="Footer">
       <a href="#install">Install</a>
       <a href="privacy.html">Privacy policy</a>
       <a href="https://github.com/ryannapp12/truvexa/issues">Report a problem</a>
     </nav>
-    <p>Copyright 2026 Truvexa. All rights reserved.</p>
-    <p class="mission">Restore authenticity to the digital experience.</p>
+    <p>Copyright 2026 SlopVoid. All rights reserved.</p>
+    <p class="mission">Take back your internet.</p>
   </div>
 </footer>
 
 <script>
 (function () {
-  var CHROME_ZIP = 'https://github.com/ryannapp12/truvexa/releases/latest/download/truvexa-chrome.zip';
-  var FIREFOX_ZIP = 'https://github.com/ryannapp12/truvexa/releases/latest/download/truvexa-firefox.zip';
+  var CHROME_ZIP = 'https://github.com/ryannapp12/truvexa/releases/latest/download/slopvoid-chrome.zip';
+  var FIREFOX_ZIP = 'https://github.com/ryannapp12/truvexa/releases/latest/download/slopvoid-firefox.zip';
 
   // STORE_LINKS: when a store approves the listing, paste its link between the
   // quotes. The big button then becomes a one-click install for that browser.
@@ -531,9 +543,9 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
       steps.style.display = '';
       if (store) {
         button('Add to ' + NAMES[which], store);
-        detect.textContent = lead + NAMES[which] + where + '. One click installs Truvexa from the store.';
+        detect.textContent = lead + NAMES[which] + where + '. One click installs SlopVoid from the store.';
       } else {
-        button('Download for ' + NAMES[which], CHROME_ZIP);
+        button('Add to ' + NAMES[which], CHROME_ZIP);
         detect.textContent = lead + NAMES[which] + where + '. Download, then follow the steps below. It takes about two minutes.';
       }
     } else if (which === 'firefox') {
@@ -542,34 +554,34 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
       steps.style.display = '';
       if (STORE_LINKS.firefox) {
         button('Add to Firefox', STORE_LINKS.firefox);
-        detect.textContent = lead + 'Firefox' + where + '. One click installs Truvexa from Firefox Add-ons.';
+        detect.textContent = lead + 'Firefox' + where + '. One click installs SlopVoid from Firefox Add-ons.';
       } else {
-        button('Download for Firefox', FIREFOX_ZIP);
-        detect.textContent = lead + 'Firefox' + where + '. For now Firefox can only load Truvexa until it is closed. The steps are below.';
+        button('Add to Firefox', FIREFOX_ZIP);
+        detect.textContent = lead + 'Firefox' + where + '. For now Firefox can only load SlopVoid until it is closed. The steps are below.';
       }
     } else if (which === 'safari') {
       show(panels.safari);
       alt.style.display = 'none';
       steps.style.display = 'none';
       if (STORE_LINKS.safari) {
-        button('Get Truvexa on the App Store', STORE_LINKS.safari);
-        detect.textContent = 'Truvexa for Safari is on the App Store.';
+        button('Get SlopVoid on the App Store', STORE_LINKS.safari);
+        detect.textContent = 'SlopVoid for Safari is on the App Store.';
       } else {
         button('See what works on Apple devices', '#install');
         detect.textContent = ios
-          ? 'Truvexa for Safari on iPhone and iPad is not out yet. You can install it today on a computer.'
-          : 'Truvexa for Safari is not out yet. On this Mac you can install it today in Chrome, Edge, Brave, Opera or Vivaldi.';
+          ? 'SlopVoid for Safari on iPhone and iPad is not out yet. You can install it today on a computer.'
+          : 'SlopVoid for Safari is not out yet. On this Mac you can install it today in Chrome, Edge, Brave, Opera or Vivaldi.';
       }
     } else if (which === 'android') {
       show(panels.android);
       alt.style.display = 'none';
       steps.style.display = 'none';
       if (STORE_LINKS.firefox) {
-        button('Get Truvexa for Firefox on Android', STORE_LINKS.firefox);
-        detect.textContent = 'Truvexa works in Firefox for Android.';
+        button('Get SlopVoid for Firefox on Android', STORE_LINKS.firefox);
+        detect.textContent = 'SlopVoid works in Firefox for Android.';
       } else {
         button('See what works on Android', '#install');
-        detect.textContent = 'Truvexa for Android phones is not out yet. You can install it today on a computer.';
+        detect.textContent = 'SlopVoid for Android phones is not out yet. You can install it today on a computer.';
       }
     }
   }
@@ -634,7 +646,7 @@ try { var t = localStorage.getItem('truvexa-theme'); if (t === 'light' || t === 
       (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
     var next = current === 'light' ? 'dark' : 'light';
     root.setAttribute('data-theme', next);
-    try { localStorage.setItem('truvexa-theme', next); } catch (e) {}
+    try { localStorage.setItem('slopvoid-theme', next); } catch (e) {}
   });
 })();
 </script>

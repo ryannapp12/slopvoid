@@ -1,9 +1,9 @@
-# Truvexa
+# SlopVoid
 
-**Experience a more human internet.**
+**Take back your internet.**
 
-Truvexa is a free browser extension that detects and filters AI-generated
-content as you browse. It labels, blurs, collapses or completely removes
+SlopVoid is a free browser extension that detects, filters and controls
+AI-generated content across the web. It labels, blurs, collapses or completely removes
 posts, videos and images that carry evidence of being AI-generated.
 
 **Get it here: https://ryannapp12.github.io/truvexa/**
@@ -30,14 +30,14 @@ browser, not inside phone apps.
 
 ## Privacy
 
-Everything runs on your device. Truvexa collects nothing and sends nothing.
+Everything runs on your device. SlopVoid collects nothing and sends nothing.
 Read the [privacy policy](https://ryannapp12.github.io/truvexa/privacy.html).
 
 ## Help
 
-Something not working, or a site showing AI content Truvexa missed?
+Something not working, or a site showing AI content SlopVoid missed?
 [Open an issue](https://github.com/ryannapp12/truvexa/issues).
 
-Beyond the synthetic.
+Keep it human.
 
-Copyright 2026 Truvexa. All rights reserved. See [LICENSE](LICENSE).
+Copyright 2026 SlopVoid. All rights reserved. See [LICENSE](LICENSE).
