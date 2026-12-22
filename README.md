@@ -1,11 +1,12 @@
-# Veyra
+# Truvexa
 
-**The internet, unfiltered by AI.**
+**Experience a more human internet.**
 
-Veyra is a free browser extension that labels, blurs, collapses or completely
-removes posts, videos and images that carry evidence of being AI-generated.
+Truvexa is a free browser extension that detects and filters AI-generated
+content as you browse. It labels, blurs, collapses or completely removes
+posts, videos and images that carry evidence of being AI-generated.
 
-**Get it here: https://ryannapp12.github.io/veyra/**
+**Get it here: https://ryannapp12.github.io/truvexa/**
 
 That page has step-by-step install instructions for Chrome, Edge, Brave, Opera
 and Vivaldi on Windows, Mac, Linux and Chromebook, and for Firefox.
@@ -29,14 +30,14 @@ browser, not inside phone apps.
 
 ## Privacy
 
-Everything runs on your device. Veyra collects nothing and sends nothing.
-Read the [privacy policy](https://ryannapp12.github.io/veyra/privacy.html).
+Everything runs on your device. Truvexa collects nothing and sends nothing.
+Read the [privacy policy](https://ryannapp12.github.io/truvexa/privacy.html).
 
 ## Help
 
-Something not working, or a site showing AI content Veyra missed?
-[Open an issue](https://github.com/ryannapp12/veyra/issues).
+Something not working, or a site showing AI content Truvexa missed?
+[Open an issue](https://github.com/ryannapp12/truvexa/issues).
 
-More human. Less artificial.
+Beyond the synthetic.
 
-Copyright 2026 Veyra. All rights reserved. See [LICENSE](LICENSE).
+Copyright 2026 Truvexa. All rights reserved. See [LICENSE](LICENSE).
