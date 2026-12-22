@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SlopVoid demo feed</title>
+<link rel="icon" href="img/favicon.png">
+<style>
+  body { font: 15px/1.5 system-ui, sans-serif; background: #f3f4f6; margin: 0; padding: 24px 16px; color: #111; }
+  .feed, .intro { max-width: 560px; margin: 0 auto; }
+  .intro { margin-bottom: 20px; font-size: 14px; color: #374151; }
+  .intro a { color: inherit; }
+  article, .card { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+  .who { font-weight: 700; margin-bottom: 2px; }
+  .chip { display: inline-block; font-size: 12px; color: #555; margin-bottom: 8px; }
+  img { display: block; width: 256px; height: 256px; max-width: 100%; border-radius: 8px; margin-top: 8px; }
+</style>
+</head>
+<body>
+<div class="intro">A practice feed for trying <a href="./">SlopVoid</a>. Half of these posts carry the kind of evidence SlopVoid looks for and half do not. With the extension installed, the first kind is covered and says why. Without it, this is an ordinary page.</div>
+<div class="feed">
+
+<article id="p-human">
+  <div class="who">Sam</div>
+  <div>Finally fixed the leaky tap. Took three trips to the hardware store and one flooded cupboard.</div>
+</article>
+
+<article id="p-label">
+  <div class="who">travel.dreams</div>
+  <div class="chip"><span>AI info</span></div>
+  <div>Sunrise over the floating islands.</div>
+</article>
+
+<article id="p-discussion">
+  <div class="who">Josh</div>
+  <div>Whoever creates a browser extension that automatically BLOCKS all AI-generated content from the internet is going to be a NATIONAL HERO. I'm tired of not knowing what's REAL anymore.</div>
+</article>
+
+<article id="p-hashtag">
+  <div class="who">neon.atelier</div>
+  <div>New series dropping this week. <a href="#">#midjourney</a> <a href="#">#aiart</a> <a href="#">#cyberpunk</a></div>
+</article>
+
+<article id="p-sd">
+  <div class="who">lighthouse_keeper</div>
+  <div>Painted this one last night.</div>
+  <img src="demo/sd.png" alt="">
+</article>
+
+<article id="p-xmp">
+  <div class="who">daily.render</div>
+  <div>Green study no. 4</div>
+  <img src="demo/xmp-ai.png" alt="">
+</article>
+
+<article id="p-clean-img">
+  <div class="who">Priya</div>
+  <div>Sky from the ferry this morning.</div>
+  <img src="demo/clean.png" alt="">
+</article>
+
+<article id="p-ai-text">
+  <div class="who">GrowthMindset Daily</div>
+  <div>
+    <p>In today's fast-paced digital landscape, content creation has become a pivotal part of every brand's journey. It's important to note that authenticity isn't just a buzzword — it's the foundation of trust. Moreover, as we delve into the intricate tapestry of online communication, one thing becomes clear: audiences crave connection.</p>
+    <p>Whether you're a seasoned marketer or a curious beginner, understanding this ever-evolving space is crucial. The result? A robust strategy that fosters a sense of community and unlocks the potential of your message.</p>
+    <p>In conclusion, the path forward is a testament to the power of genuine engagement. Let's dive in and embark on this journey together.</p>
+  </div>
+</article>
+
+<article id="p-human-text">
+  <div class="who">Marco</div>
+  <div>
+    <p>We got to the trailhead around six, which was later than I wanted, and the lot was already half full. My brother forgot his boots. He hiked the whole thing in running shoes and complained for maybe ten minutes before he stopped noticing.</p>
+    <p>The first two miles are boring, honestly. Switchbacks through scrub, nothing to look at, and the dog kept trying to eat something off the side of the trail. Then you come around a corner and the whole valley is just there.</p>
+  </div>
+</article>
+
+<article id="p-ig-label">
+  <header><div class="who">caileigh.example</div><span class="chip"><span>AI content</span></span></header>
+  <img src="demo/clean.png" alt="">
+  <div>The best gift under the tree.</div>
+</article>
+
+<div class="card" id="p-unknown-markup">
+  <div><div class="who">some.account</div><div><span>AI content</span></div></div>
+  <img src="demo/clean.png" alt="">
+</div>
+
+<div class="card" id="p-unknown-textonly">
+  <div><div class="who">another.account</div><div><span>AI content</span></div></div>
+  <div>A text-only post in unfamiliar markup. It has no image at all, and it runs long enough to be the height of a small post.</div>
+</div>
+
+<article id="p-late-label">
+  <div class="who">slow.loader</div><span class="chip"><span id="late-slot"></span></span>
+  <div>Label text arrives two seconds after the post is drawn.</div>
+</article>
+
+<article id="p-leftover">
+  <div class="who">totally_real_reviews</div>
+  <div>Certainly! Here is a five-star review for the blender. As an AI language model, I have not used the product, but it blends smoothly and looks great on any counter.</div>
+</article>
+
+</div>
+
+<script>
+// Like a real site, one label arrives a moment after its post is drawn.
+setTimeout(function () { document.getElementById('late-slot').textContent = 'AI content'; }, 2000);
+</script>
+</body>
+</html>
