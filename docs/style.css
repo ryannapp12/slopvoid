@@ -1,0 +1,30 @@
+:root { color-scheme: light dark; --fg: #111827; --muted: #4b5563; --line: #e5e7eb; --bg: #f9fafb; --card: #fff; --accent: #b91c1c; }
+@media (prefers-color-scheme: dark) {
+  :root { --fg: #f3f4f6; --muted: #9ca3af; --line: #374151; --bg: #0b1220; --card: #111827; --accent: #ef4444; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 860px; margin: 0 auto; padding: 48px 20px 72px; }
+a { color: var(--accent); }
+.hero { text-align: center; padding-bottom: 12px; }
+.hero img { border-radius: 22px; }
+h1 { font-size: clamp(32px, 6vw, 46px); line-height: 1.15; margin: 14px 0 10px; }
+h2 { font-size: 24px; margin: 52px 0 12px; }
+h3 { font-size: 18px; margin: 0 0 6px; }
+.lead { font-size: 20px; color: var(--muted); max-width: 620px; margin: 0 auto 24px; }
+.btn { display: inline-block; padding: 14px 30px; border-radius: 12px; background: var(--accent); color: #fff; font-weight: 700; text-decoration: none; font-size: 18px; }
+.btn.small { padding: 10px 20px; font-size: 16px; }
+.note { color: var(--muted); font-size: 14px; margin-top: 10px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+.card p { margin: 0; color: var(--muted); font-size: 15px; }
+.soon { display: inline-block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: 2px 10px; margin-bottom: 8px; }
+ol.steps { padding-left: 22px; }
+ol.steps li { margin: 10px 0; }
+code { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; font-size: 15px; }
+figure { margin: 18px 0 0; }
+figure img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); display: block; }
+figcaption { color: var(--muted); font-size: 14px; margin-top: 6px; text-align: center; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+ul { padding-left: 22px; }
+footer { margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; text-align: center; }

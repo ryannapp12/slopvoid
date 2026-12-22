@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Content Filter: see less AI on the web</title>
+<meta name="description" content="A free browser extension that labels, blurs or removes posts and images that carry evidence of being made by AI. Private by design.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section class="hero">
+    <img src="img/icon.png" width="88" height="88" alt="">
+    <h1>See less AI on the web</h1>
+    <p class="lead">AI Content Filter finds posts and images that carry evidence of being made by AI, then labels, blurs or removes them. You choose.</p>
+    <a class="btn" href="#install">Get it free</a>
+    <p class="note">Works on Instagram, Facebook, TikTok, YouTube, X, Reddit and the rest of the web. Nothing leaves your device.</p>
+  </section>
+
+  <section class="two">
+    <figure><img src="img/blur.jpg" alt="A feed where posts labelled as AI are blurred, each with a red label explaining why"><figcaption>Blur: AI posts are covered, with the reason shown.</figcaption></figure>
+    <figure><img src="img/remove.jpg" alt="The same feed with the AI posts gone and only the other posts left"><figcaption>Remove: AI posts are gone from the feed.</figcaption></figure>
+  </section>
+
+  <h2 id="install">Install</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Chrome, Edge, Brave, Arc</h3>
+      <p>Available now. Follow the five steps below. A one-click version in the Chrome Web Store is on its way.</p>
+      <p style="margin-top:14px"><a class="btn small" href="https://github.com/ryannapp12/ai-content-filter/releases/latest/download/ai-content-filter-chrome.zip">Download</a></p>
+    </div>
+    <div class="card">
+      <span class="soon">Coming soon</span>
+      <h3>iPhone and iPad</h3>
+      <p>A Safari version is built and headed to the App Store.</p>
+    </div>
+    <div class="card">
+      <span class="soon">Coming soon</span>
+      <h3>Firefox and Android</h3>
+      <p>A Firefox version, including Firefox for Android, is headed to Firefox Add-ons.</p>
+    </div>
+  </div>
+
+  <h2>Install on a computer in five steps</h2>
+  <ol class="steps">
+    <li>Click <a href="https://github.com/ryannapp12/ai-content-filter/releases/latest/download/ai-content-filter-chrome.zip"><b>Download</b></a>. A file named <code>ai-content-filter-chrome.zip</code> is saved to your Downloads folder.</li>
+    <li>Open your Downloads folder and double-click the file. On Windows, right-click it and choose <b>Extract All</b>. You now have a folder named <code>ai-content-filter-chrome</code>.</li>
+    <li>In your browser, click the address bar, type <code>chrome://extensions</code> and press Enter.</li>
+    <li>Turn on <b>Developer mode</b>. The switch is in the top right corner of that page.</li>
+    <li>Click <b>Load unpacked</b>, pick the <code>ai-content-filter-chrome</code> folder, and click Select.</li>
+  </ol>
+  <p>A welcome page opens and asks how you want AI content handled. That is it. Keep the folder where it is: if you delete it, the filter stops working.</p>
+
+  <h2>What it catches</h2>
+  <ul>
+    <li><b>Posts the platform labelled.</b> Instagram and Facebook mark posts "AI content". TikTok marks them "AI-generated". YouTube marks "Altered or synthetic content". The filter acts on those labels.</li>
+    <li><b>Images that say so themselves.</b> Many AI tools stamp their images with Content Credentials or leave generator details in the file. The filter reads them.</li>
+    <li><b>Posts their creators tagged</b> with things like #aiart, #midjourney or #sora.</li>
+    <li><b>Text that reads like unedited AI writing.</b> This is a guess, and the filter says so.</li>
+  </ul>
+
+  <h2>What it misses</h2>
+  <p>AI content that nobody labelled and that carries no trace of how it was made. No tool can spot that reliably, and anyone who says theirs can is guessing. AI Content Filter only acts on evidence, and every label tells you what the evidence was.</p>
+
+  <h2>Private by design</h2>
+  <p>The filter runs entirely on your device. It has no accounts, no tracking and no servers. It does not collect, store or send anything about you or what you look at. Read the <a href="privacy.html">privacy policy</a>.</p>
+
+  <footer>
+    <p><a href="privacy.html">Privacy policy</a> · <a href="https://github.com/ryannapp12/ai-content-filter/issues">Report a problem</a></p>
+    <p>Copyright 2026 AI Content Filter. All rights reserved.</p>
+  </footer>
+</main>
+</body>
+</html>
