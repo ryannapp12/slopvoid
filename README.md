@@ -1,6 +1,6 @@
 # SlopVoid
 
-**Take back your internet.**
+**AI slop stops here.** Detect and filter AI-generated content as you browse.
 
 SlopVoid is a free browser extension that detects, filters and controls
 AI-generated content across the web. It labels, blurs, collapses or completely removes
