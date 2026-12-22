@@ -3,73 +3,613 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Content Filter: see less AI on the web</title>
-<meta name="description" content="A free browser extension that labels, blurs or removes posts and images that carry evidence of being made by AI. Private by design.">
-<link rel="icon" href="img/icon.png">
+<title>Veyra: the internet, unfiltered by AI</title>
+<meta name="description" content="Veyra is a free browser extension that labels, blurs or removes posts, videos and images that carry evidence of being AI-generated. Install steps for Windows, Mac, Linux and Chromebook.">
+<meta name="theme-color" content="#09090B">
+<link rel="canonical" href="https://ryannapp12.github.io/veyra/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Veyra: the internet, unfiltered by AI">
+<meta property="og:description" content="A free browser extension that labels, blurs or removes AI-generated posts, videos and images. Private by design.">
+<meta property="og:url" content="https://ryannapp12.github.io/veyra/">
+<meta property="og:image" content="https://ryannapp12.github.io/veyra/img/social-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.className = 'js';</script>
 </head>
 <body>
+<a class="skip" href="#install">Skip to install steps</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Veyra home">
+      <img class="mark" src="img/mark.png" alt="" width="206" height="160">
+      <img class="word" src="img/wordmark.png" alt="Veyra" width="351" height="120">
+    </a>
+    <nav aria-label="On this page">
+      <a href="#install">Install</a>
+      <a href="#use" class="opt">How to use</a>
+      <a href="#how" class="opt">How it decides</a>
+      <a href="#help">Help</a>
+      <a href="privacy.html" class="opt">Privacy</a>
+    </nav>
+  </div>
+</header>
+
 <main>
-  <section class="hero">
-    <img src="img/icon.png" width="88" height="88" alt="">
-    <h1>See less AI on the web</h1>
-    <p class="lead">AI Content Filter finds posts and images that carry evidence of being made by AI, then labels, blurs or removes them. You choose.</p>
-    <a class="btn" href="#install">Get it free</a>
-    <p class="note">Works on Instagram, Facebook, TikTok, YouTube, X, Reddit and the rest of the web. Nothing leaves your device.</p>
-  </section>
+<div class="wrap">
 
-  <section class="two">
-    <figure><img src="img/blur.jpg" alt="A feed where posts labelled as AI are blurred, each with a red label explaining why"><figcaption>Blur: AI posts are covered, with the reason shown.</figcaption></figure>
-    <figure><img src="img/remove.jpg" alt="The same feed with the AI posts gone and only the other posts left"><figcaption>Remove: AI posts are gone from the feed.</figcaption></figure>
-  </section>
+  <div class="hero">
+    <p class="kicker">More human. Less artificial.</p>
+    <h1>The internet, <em>unfiltered by AI.</em></h1>
+    <p class="lead">Veyra is a free browser extension that finds posts, videos and images carrying evidence of being AI-generated, then labels, blurs or removes them. You choose.</p>
+    <div class="cta">
+      <a class="btn" id="cta-main" href="https://github.com/ryannapp12/veyra/releases/latest/download/veyra-chrome.zip">Download for Chrome, Edge and Brave</a>
+      <a class="btn ghost" id="cta-alt" href="https://github.com/ryannapp12/veyra/releases/latest/download/veyra-firefox.zip">Download for Firefox</a>
+      <a class="btn ghost" id="cta-steps" href="#install">Install steps</a>
+    </div>
+    <p class="detect" id="detect">After the download, follow the install steps below. It takes about two minutes.</p>
+    <ul class="facts" aria-label="Key facts">
+      <li>Free</li>
+      <li>No account</li>
+      <li>Nothing leaves your device</li>
+      <li>Windows, Mac, Linux, Chromebook</li>
+    </ul>
 
-  <h2 id="install">Install</h2>
-  <div class="cards">
-    <div class="card">
-      <h3>Chrome, Edge, Brave, Arc</h3>
-      <p>Available now. Follow the five steps below. A one-click version in the Chrome Web Store is on its way.</p>
-      <p style="margin-top:14px"><a class="btn small" href="https://github.com/ryannapp12/ai-content-filter/releases/latest/download/ai-content-filter-chrome.zip">Download</a></p>
-    </div>
-    <div class="card">
-      <span class="soon">Coming soon</span>
-      <h3>iPhone and iPad</h3>
-      <p>A Safari version is built and headed to the App Store.</p>
-    </div>
-    <div class="card">
-      <span class="soon">Coming soon</span>
-      <h3>Firefox and Android</h3>
-      <p>A Firefox version, including Firefox for Android, is headed to Firefox Add-ons.</p>
+    <div class="shots">
+      <figure><img src="img/blur.jpg" width="1280" height="800" alt="A feed where the posts flagged as AI are blurred. Each has a small dark label with a violet edge that says why it was flagged."><figcaption>Blur. AI posts are covered and the label says why.</figcaption></figure>
+      <figure><img src="img/remove.jpg" width="1280" height="800" alt="The same feed with the AI posts gone. Only the other posts are left."><figcaption>Remove. AI posts are taken out of the feed.</figcaption></figure>
     </div>
   </div>
 
-  <h2>Install on a computer in five steps</h2>
-  <ol class="steps">
-    <li>Click <a href="https://github.com/ryannapp12/ai-content-filter/releases/latest/download/ai-content-filter-chrome.zip"><b>Download</b></a>. A file named <code>ai-content-filter-chrome.zip</code> is saved to your Downloads folder.</li>
-    <li>Open your Downloads folder and double-click the file. On Windows, right-click it and choose <b>Extract All</b>. You now have a folder named <code>ai-content-filter-chrome</code>.</li>
-    <li>In your browser, click the address bar, type <code>chrome://extensions</code> and press Enter.</li>
-    <li>Turn on <b>Developer mode</b>. The switch is in the top right corner of that page.</li>
-    <li>Click <b>Load unpacked</b>, pick the <code>ai-content-filter-chrome</code> folder, and click Select.</li>
-  </ol>
-  <p>A welcome page opens and asks how you want AI content handled. That is it. Keep the folder where it is: if you delete it, the filter stops working.</p>
+  <!-- ===================================================== INSTALL -->
+  <section id="install">
+    <h2>Install Veyra</h2>
+    <p class="intro">Pick your browser. The steps change to match. Veyra is not in the browser stores yet, so for now it is installed by hand. It is safe and takes about two minutes.</p>
 
-  <h2>What it catches</h2>
-  <ul>
-    <li><b>Posts the platform labelled.</b> Instagram and Facebook mark posts "AI content". TikTok marks them "AI-generated". YouTube marks "Altered or synthetic content". The filter acts on those labels.</li>
-    <li><b>Images that say so themselves.</b> Many AI tools stamp their images with Content Credentials or leave generator details in the file. The filter reads them.</li>
-    <li><b>Posts their creators tagged</b> with things like #aiart, #midjourney or #sora.</li>
-    <li><b>Text that reads like unedited AI writing.</b> This is a guess, and the filter says so.</li>
-  </ul>
+    <div class="picker">
+      <span class="label" id="pick-browser">Your browser</span>
+      <div class="chips" role="group" aria-labelledby="pick-browser">
+        <button type="button" data-pick="chrome" aria-pressed="false">Chrome</button>
+        <button type="button" data-pick="edge" aria-pressed="false">Edge</button>
+        <button type="button" data-pick="brave" aria-pressed="false">Brave</button>
+        <button type="button" data-pick="opera" aria-pressed="false">Opera</button>
+        <button type="button" data-pick="vivaldi" aria-pressed="false">Vivaldi</button>
+        <button type="button" data-pick="firefox" aria-pressed="false">Firefox</button>
+        <button type="button" data-pick="safari" aria-pressed="false">Safari, iPhone, iPad</button>
+        <button type="button" data-pick="android" aria-pressed="false">Android phone</button>
+      </div>
+    </div>
 
-  <h2>What it misses</h2>
-  <p>AI content that nobody labelled and that carries no trace of how it was made. No tool can spot that reliably, and anyone who says theirs can is guessing. AI Content Filter only acts on evidence, and every label tells you what the evidence was.</p>
+    <!-- Chrome, Edge, Brave, Opera, Vivaldi -->
+    <div class="panel on bsel" id="panel-chromium">
+      <span class="status now">Available now</span>
+      <h3><span data-b="any">Chrome, Edge, Brave, Opera and Vivaldi</span><span data-b="chrome">Chrome</span><span data-b="edge">Microsoft Edge</span><span data-b="brave">Brave</span><span data-b="opera">Opera</span><span data-b="vivaldi">Vivaldi</span> on a computer</h3>
+      <p>Works on Windows, Mac, Linux and Chromebook. Arc and other browsers built on Chrome use the same steps.</p>
 
-  <h2>Private by design</h2>
-  <p>The filter runs entirely on your device. It has no accounts, no tracking and no servers. It does not collect, store or send anything about you or what you look at. Read the <a href="privacy.html">privacy policy</a>.</p>
+      <div class="picker" style="margin-top:16px">
+        <span class="label" id="pick-os">Your computer</span>
+        <div class="chips" role="group" aria-labelledby="pick-os">
+          <button type="button" data-os-pick="windows" aria-pressed="false">Windows</button>
+          <button type="button" data-os-pick="mac" aria-pressed="false">Mac</button>
+          <button type="button" data-os-pick="linux" aria-pressed="false">Linux</button>
+          <button type="button" data-os-pick="chromebook" aria-pressed="false">Chromebook</button>
+        </div>
+      </div>
 
-  <footer>
-    <p><a href="privacy.html">Privacy policy</a> · <a href="https://github.com/ryannapp12/ai-content-filter/issues">Report a problem</a></p>
-    <p>Copyright 2026 AI Content Filter. All rights reserved.</p>
-  </footer>
+      <ol class="steps">
+        <li>
+          <h4>Download Veyra</h4>
+          <p>Click the button. A file named <code>veyra-chrome.zip</code> is saved to your Downloads folder.</p>
+          <p><a class="btn small" href="https://github.com/ryannapp12/veyra/releases/latest/download/veyra-chrome.zip">Download veyra-chrome.zip</a></p>
+          <p class="see"><b>You will see:</b> the download appear at the top right of the browser window.</p>
+        </li>
+        <li>
+          <h4>Unzip the file</h4>
+          <p data-o="windows"><b>Windows.</b> Open your Downloads folder. Right-click <code>veyra-chrome.zip</code>, choose <b>Extract All</b>, then click <b>Extract</b>.</p>
+          <p data-o="mac"><b>Mac.</b> Open your Downloads folder in Finder and double-click <code>veyra-chrome.zip</code>.</p>
+          <p data-o="linux"><b>Linux.</b> Open your Downloads folder, right-click <code>veyra-chrome.zip</code> and choose <b>Extract Here</b>.</p>
+          <p data-o="chromebook"><b>Chromebook.</b> Open the Files app, go to Downloads, right-click <code>veyra-chrome.zip</code> and choose <b>Extract all</b>.</p>
+          <p class="see"><b>You will see:</b> an ordinary folder named <code>veyra-chrome</code> next to the zip file.</p>
+        </li>
+        <li>
+          <h4>Put the folder somewhere it can stay</h4>
+          <p>Drag the <code>veyra-chrome</code> folder into your Documents folder, or anywhere you will not tidy it away.</p>
+          <p class="see"><b>Why:</b> your browser reads Veyra from this folder every time it starts. If the folder is moved or deleted later, Veyra stops working.</p>
+        </li>
+        <li>
+          <h4>Open the Extensions page</h4>
+          <p>Click the address bar at the top of your browser, type
+            <span data-b="any chrome"><code>chrome://extensions</code></span><span data-b="edge"><code>edge://extensions</code></span><span data-b="brave"><code>brave://extensions</code></span><span data-b="opera"><code>opera://extensions</code></span><span data-b="vivaldi"><code>vivaldi://extensions</code></span>
+            and press Enter. <button type="button" class="copy" id="copy-addr">Copy address</button></p>
+          <p data-b="any">That address works in Chrome, Edge, Brave, Opera and Vivaldi.</p>
+          <p class="see"><b>You will see:</b> a page titled Extensions that lists what is installed. Browsers do not let a website open this page for you, which is why it has to be typed.</p>
+        </li>
+        <li>
+          <h4>Turn on Developer mode</h4>
+          <p data-b="any">Find the <b>Developer mode</b> switch and turn it on. In Chrome, Brave, Opera and Vivaldi it is in the top right corner of the page. In Edge it is in the menu on the left.</p>
+          <p data-b="chrome brave opera vivaldi">Find the <b>Developer mode</b> switch in the top right corner of the page and turn it on.</p>
+          <p data-b="edge">Find the <b>Developer mode</b> switch in the menu on the left side of the page and turn it on. If you cannot see the menu, make the window wider.</p>
+          <p class="see"><b>You will see:</b> new buttons appear. One of them says Load unpacked.</p>
+        </li>
+        <li>
+          <h4>Load the Veyra folder</h4>
+          <p>Click <b>Load unpacked</b>. A file window opens. Find the <code>veyra-chrome</code> folder, click it once so it is highlighted, then click
+            <span data-o="windows"><b>Select Folder</b><span class="osname"> on Windows</span></span><span data-o="mac"><b>Select</b><span class="osname"> on a Mac</span></span><span data-o="linux"><b>Select</b> or <b>Open</b><span class="osname"> on Linux</span></span><span data-o="chromebook"><b>Open</b><span class="osname"> on a Chromebook</span></span>.</p>
+          <p>Pick the folder itself. Do not open it and pick a file inside.</p>
+          <p class="see"><b>You will see:</b> Veyra in the list with its violet V icon, and a welcome tab opens.</p>
+        </li>
+        <li>
+          <h4>Choose what happens to AI content</h4>
+          <p>On the welcome tab, pick <b>Remove</b>, <b>Blur</b>, <b>Collapse</b> or <b>Just label it</b>. You can change this at any time.</p>
+        </li>
+        <li>
+          <h4>Pin Veyra to your toolbar</h4>
+          <p data-b="any">Click the puzzle-piece icon near the top right of your browser, then click the pin next to Veyra. In Edge it is an eye icon. In Opera, click the cube icon first.</p>
+          <p data-b="chrome brave">Click the puzzle-piece icon near the top right of your browser, then click the pin next to Veyra.</p>
+          <p data-b="edge">Click the puzzle-piece icon near the top right of Edge, then click the eye icon next to Veyra.</p>
+          <p data-b="opera">Click the cube icon near the top right of Opera, then click the pin next to Veyra.</p>
+          <p data-b="vivaldi">Vivaldi shows the Veyra icon to the right of the address bar by itself. If it is hidden, click the small extensions toggle there.</p>
+          <p class="see"><b>You will see:</b> the violet V icon in your toolbar. Click it to open Veyra's settings.</p>
+        </li>
+        <li>
+          <h4>Refresh the tabs you already had open</h4>
+          <p>Veyra starts working in a tab the next time that tab loads. New tabs work straight away.</p>
+        </li>
+      </ol>
+
+      <div class="callout">
+        <p><b>About the Developer mode notice.</b> Your browser may show a notice about Developer mode, or about extensions that did not come from its store. That is normal for any extension installed this way. It goes away once Veyra is in the store.</p>
+      </div>
+      <div class="callout" data-o="chromebook">
+        <p><b>School or work Chromebook?</b> Many are locked so that Developer mode cannot be turned on. If the switch is missing or greyed out, Veyra cannot be installed on that Chromebook until it is in the Chrome Web Store.</p>
+      </div>
+    </div>
+
+    <!-- Firefox on a computer -->
+    <div class="panel" id="panel-firefox">
+      <span class="status soon">Temporary install only, for now</span>
+      <h3>Firefox on a computer</h3>
+      <p>Firefox only keeps add-ons that come from Firefox Add-ons. Until Veyra is listed there, Firefox can load it as a temporary add-on. It works, but <b>it is removed every time Firefox closes</b>, so you repeat steps 2 to 4 each time you open Firefox.</p>
+      <ol class="steps">
+        <li>
+          <h4>Download Veyra for Firefox</h4>
+          <p>A file named <code>veyra-firefox.zip</code> is saved to your Downloads folder. Leave it zipped.</p>
+          <p><a class="btn small" href="https://github.com/ryannapp12/veyra/releases/latest/download/veyra-firefox.zip">Download veyra-firefox.zip</a></p>
+        </li>
+        <li>
+          <h4>Open the debugging page</h4>
+          <p>Click the address bar, type <code>about:debugging</code> and press Enter.</p>
+        </li>
+        <li>
+          <h4>Choose This Firefox</h4>
+          <p>Click <b>This Firefox</b> in the menu on the left.</p>
+        </li>
+        <li>
+          <h4>Load the file</h4>
+          <p>Click <b>Load Temporary Add-on</b>, then pick <code>veyra-firefox.zip</code> from your Downloads folder.</p>
+          <p class="see"><b>You will see:</b> Veyra listed under Temporary Extensions, and a welcome tab opens.</p>
+        </li>
+        <li>
+          <h4>Pin it and refresh your tabs</h4>
+          <p>Click the puzzle-piece icon in the toolbar, click the gear next to Veyra and choose <b>Pin to Toolbar</b>. Then refresh any tabs that were already open.</p>
+        </li>
+      </ol>
+      <div class="callout warn">
+        <p><b>Good to know.</b> The Firefox version has had less testing than the Chrome one. If nothing gets flagged, open <code>about:addons</code>, click Veyra, open <b>Permissions</b> and switch on access to all websites. If something else is wrong, <a href="https://github.com/ryannapp12/veyra/issues">tell us</a>.</p>
+      </div>
+    </div>
+
+    <!-- Safari, iPhone, iPad -->
+    <div class="panel" id="panel-apple">
+      <span class="status soon">Not available yet</span>
+      <h3>Safari on iPhone, iPad and Mac</h3>
+      <p><b>iPhone and iPad.</b> A Safari version of Veyra is built. Apple only allows Safari extensions to be installed from the App Store, so it cannot be installed from this page. It arrives when the App Store listing is approved.</p>
+      <p><b>Other browsers on iPhone and iPad.</b> Chrome, Firefox and Edge on an iPhone cannot run extensions at all. Apple does not allow it. Safari will be the only way.</p>
+      <p><b>Safari on a Mac.</b> Not available yet. On your Mac you can use Veyra today in Chrome, Edge, Brave, Opera or Vivaldi. Pick one of those above.</p>
+    </div>
+
+    <!-- Android -->
+    <div class="panel" id="panel-android">
+      <span class="status soon">Not available yet</span>
+      <h3>Android phones and tablets</h3>
+      <p><b>Firefox for Android.</b> Veyra is built for it. Firefox for Android only installs add-ons from Firefox Add-ons, so it cannot be installed from this page. It arrives when that listing is approved.</p>
+      <p><b>Chrome on Android.</b> Chrome on Android cannot run extensions. Google does not allow it.</p>
+      <p>On a computer you can install Veyra today. Open this page there.</p>
+    </div>
+
+    <div class="grid c2" style="margin-top:16px">
+      <div class="card">
+        <span class="tag">Coming to the stores</span>
+        <h3>One-click install is on its way</h3>
+        <p>Veyra is headed for the Chrome Web Store, Microsoft Edge Add-ons, Firefox Add-ons and the App Store. Each store reviews it first. Once a listing is approved, the button at the top of this page becomes a one-click install for that browser, and updates happen by themselves.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Phone apps</span>
+        <h3>Instagram, TikTok and other apps</h3>
+        <p>Veyra works on websites, in a browser. It cannot change what you see inside the Instagram, Facebook, TikTok, YouTube, X or Reddit apps. No extension can. To use Veyra with those services, open their websites in a browser that has Veyra installed.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================== USE -->
+  <section id="use">
+    <h2>How to use it</h2>
+    <p class="intro">Click the violet V icon in your toolbar to open Veyra. Everything is on one small panel.</p>
+
+    <div class="split">
+      <div>
+        <h3>Choose what happens to AI content</h3>
+        <div class="grid c2" style="margin:12px 0 18px">
+          <div class="card"><h3>Label</h3><p>The post stays as it is. A small label says it was flagged and why.</p></div>
+          <div class="card"><h3>Blur</h3><p>The post is blurred and videos are paused. Click the label to see it.</p></div>
+          <div class="card"><h3>Collapse</h3><p>The post shrinks to a single line. Click it to open the post.</p></div>
+          <div class="card"><h3>Remove</h3><p>The post is taken out of your feed. Nothing marks where it was. In full-screen video feeds such as Reels, Shorts and TikTok, Veyra skips to the next video instead.</p></div>
+        </div>
+        <p>Remove hides mistakes too, because there is nothing left to click. Veyra's panel shows how many items were removed from the page you are on. If you want to check its work, use Blur for a few days first.</p>
+      </div>
+      <figure class="popup">
+        <img src="img/popup.png" width="330" height="543" alt="Veyra's settings panel. It shows the site name, how many posts were flagged, four buttons for Label, Blur, Collapse and Remove, and switches for each kind of evidence.">
+        <figcaption>Veyra's panel. Click the V icon in your toolbar to open it.</figcaption>
+      </figure>
+    </div>
+
+    <h3 style="margin-top:28px">What the label means</h3>
+    <div class="tablewrap">
+      <table class="table">
+        <thead><tr><th scope="col">Label</th><th scope="col">What it means</th></tr></thead>
+        <tbody>
+          <tr><td><span class="badge">AI-generated</span></td><td>Strong evidence. The site itself labelled the post as AI, or the image file says an AI tool made it.</td></tr>
+          <tr><td><span class="badge">Likely AI</span></td><td>The person who posted it tagged it as AI, for example with #aiart.</td></tr>
+          <tr><td><span class="badge maybe">Possibly AI</span></td><td>A guess from the writing style. Veyra only adds this label. It never blurs or removes on a guess.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px">Every label gives its reason. <b>Click a label to show the post.</b> Click it again to cover the post back up.</p>
+
+    <h3 style="margin-top:28px">Other controls</h3>
+    <ul>
+      <li><b>Pause on this site.</b> Turns Veyra off for the website you are on and leaves it on everywhere else. Click again to resume.</li>
+      <li><b>On switch.</b> Turns Veyra off everywhere.</li>
+      <li><b>What counts as evidence.</b> Switch off any kind of evidence you do not want Veyra to act on. If the writing-style guess annoys you, this is where to turn it off.</li>
+      <li><b>Rescan page.</b> Checks the current page again.</li>
+    </ul>
+  </section>
+
+  <!-- ===================================================== HOW -->
+  <section id="how">
+    <h2>How it decides</h2>
+    <p class="intro">Veyra does not guess from how a picture looks. It acts on evidence it can point to, and it tells you which evidence it found.</p>
+    <div class="grid c2">
+      <div class="card"><span class="tag">Most reliable</span><h3>Labels the site added</h3><p>Instagram, Facebook, TikTok and YouTube mark some posts as AI, with wording such as "AI info", "AI-generated" or "Altered or synthetic content". Veyra reads those marks and acts on them.</p></div>
+      <div class="card"><span class="tag">Most reliable</span><h3>Proof inside the image file</h3><p>Many AI tools stamp their images with Content Credentials, or leave the name of the generator and its settings inside the file. Veyra reads the file and finds them.</p></div>
+      <div class="card"><span class="tag">Reliable</span><h3>Known AI image hosts</h3><p>An image served straight from an AI image generator's own servers is flagged.</p></div>
+      <div class="card"><span class="tag">Good</span><h3>Tags from the creator</h3><p>Posts their creators tagged with things like #aiart, #midjourney or #sora. The person who posted it said so.</p></div>
+      <div class="card"><span class="tag low">Least reliable</span><h3>Writing style</h3><p>Text that reads like unedited AI writing. This is a guess, people write this way too, and Veyra marks it as a guess. You can switch it off.</p></div>
+      <div class="card"><span class="tag">Private</span><h3>All on your device</h3><p>The checking happens inside your browser. Veyra does not send pages, pictures or anything else to a server to be analysed.</p></div>
+    </div>
+
+    <h3 style="margin-top:34px">What it cannot do</h3>
+    <ul>
+      <li><b>It cannot tell AI from real by looking.</b> Veyra does not inspect the pixels of a photo or the frames of a video. If nobody labelled an AI post and the file carries no trace of how it was made, it gets through. No tool can catch those reliably, and Veyra does not pretend to.</li>
+      <li><b>Most social sites strip the proof from image files.</b> So on Instagram, Facebook, TikTok, X and Reddit, Veyra mostly depends on the site's own label or the creator's tags. The file check helps most on blogs, news sites and forums.</li>
+      <li><b>Tags are sometimes wrong.</b> A video about AI tools can carry an AI hashtag without being AI-made. It will be marked "Likely AI". Click the label to see it.</li>
+      <li><b>It does not work inside phone apps.</b> Only on websites, in a browser.</li>
+    </ul>
+
+    <h3 style="margin-top:34px" id="sites">Where it works</h3>
+    <div class="tablewrap">
+      <table class="table">
+        <thead><tr><th scope="col">Site</th><th scope="col">What Veyra acts on there</th></tr></thead>
+        <tbody>
+          <tr><td>Instagram</td><td>The "AI info" and "AI content" labels, and creator hashtags. Works in the feed and in Reels.</td></tr>
+          <tr><td>Facebook</td><td>The "AI info" and "AI content" labels, and creator hashtags.</td></tr>
+          <tr><td>TikTok</td><td>The "AI-generated" labels on videos, and creator hashtags. Works in the For You feed, in search results and in the full-screen player.</td></tr>
+          <tr><td>YouTube</td><td>The "AI" mark on Shorts, the "Altered or synthetic content" notice, and hashtags in titles.</td></tr>
+          <tr><td>X</td><td>Creator hashtags, AI image hosts and proof inside image files. X labels very little as AI, so less is caught here.</td></tr>
+          <tr><td>Reddit</td><td>Posts from communities made for AI pictures and video, such as r/aivideo and r/midjourney, plus AI flairs, AI image hosts and proof inside image files. Reddit itself labels very little as AI, so less is caught here.</td></tr>
+          <tr><td>Any other site</td><td>Proof inside image files, AI image hosts, and the writing-style guess.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px">Sites change their pages often. If Veyra stops catching labelled posts on a site, <a href="https://github.com/ryannapp12/veyra/issues">report it</a> and it will be fixed.</p>
+  </section>
+
+  <!-- ===================================================== HELP -->
+  <section id="help">
+    <h2>Help</h2>
+    <p class="intro">Updating, removing, and fixing the common problems.</p>
+
+    <h3>Updating Veyra</h3>
+    <p>Until Veyra is in the stores it does not update itself. To get a new version:</p>
+    <ol>
+      <li>Download the zip file again from this page and unzip it.</li>
+      <li>Replace your old <code>veyra-chrome</code> folder with the new one. Keep it in the same place with the same name.</li>
+      <li>Open the Extensions page again and click the round reload arrow on the Veyra card.</li>
+      <li>Refresh your open tabs.</li>
+    </ol>
+    <p>Your settings are kept.</p>
+
+    <h3 style="margin-top:26px">Removing Veyra</h3>
+    <p>Open the Extensions page, find Veyra and click <b>Remove</b>. Then delete the <code>veyra-chrome</code> folder. Nothing else is left behind.</p>
+
+    <h3 style="margin-top:26px">Fixing problems</h3>
+    <details>
+      <summary>Nothing happens. AI posts are not flagged.</summary>
+      <div>
+        <ul>
+          <li>Refresh the tab. Tabs that were open before you installed Veyra need one refresh.</li>
+          <li>Click the Veyra icon. Check the switch at the top says On and the site is not paused.</li>
+          <li>Check the post really has an AI label or an AI hashtag. Veyra cannot catch AI content that nobody labelled.</li>
+          <li>On the Extensions page, check the switch on the Veyra card is on.</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>"Manifest file is missing or unreadable"</summary>
+      <div>
+        <p>The browser was pointed at the wrong thing. This happens when you pick the zip file, or a folder one level too high or too low.</p>
+        <p>Unzip the download first. Then click Load unpacked and pick the <code>veyra-chrome</code> folder itself. The right folder is the one that has a file named <code>manifest.json</code> directly inside it.</p>
+      </div>
+    </details>
+    <details>
+      <summary>My browser warns me about Developer mode</summary>
+      <div><p>That is normal for any extension installed by hand. It is your browser reminding you that Veyra did not come from its store. You can close the notice. It stops appearing once Veyra is installed from the store.</p></div>
+    </details>
+    <details>
+      <summary>I cannot find the Load unpacked button</summary>
+      <div><p>It only appears after Developer mode is turned on. In Chrome, Brave, Opera and Vivaldi the switch is in the top right corner of the Extensions page. In Edge it is in the menu on the left. On a school or work computer the switch may be blocked by whoever manages it.</p></div>
+    </details>
+    <details>
+      <summary>Veyra stopped working or disappeared</summary>
+      <div><p>The <code>veyra-chrome</code> folder was probably moved, renamed or deleted. Put it back, or download it again, then open the Extensions page and load it again with Load unpacked. In Firefox, a temporary add-on is removed whenever Firefox closes.</p></div>
+    </details>
+    <details>
+      <summary>Something was flagged that is not AI</summary>
+      <div><p>Click the label to show the post. The label says what the evidence was. If it was a hashtag or the writing-style guess and you would rather not use that evidence, click the Veyra icon and switch it off under "What counts as evidence".</p></div>
+    </details>
+    <details>
+      <summary>A site looks broken with Veyra on</summary>
+      <div><p>Click the Veyra icon and choose <b>Pause on this site</b>. Then please <a href="https://github.com/ryannapp12/veyra/issues">report the site</a> so it can be fixed.</p></div>
+    </details>
+
+    <h3 style="margin-top:30px" id="faq">Questions</h3>
+    <details>
+      <summary>Is it free?</summary>
+      <div><p>Yes. Veyra is free to download and use. There is no account and no sign-up.</p></div>
+    </details>
+    <details>
+      <summary>Does it work in the Instagram or TikTok app?</summary>
+      <div><p>No. Browser extensions cannot change phone apps. Veyra works on the websites of those services, opened in a browser on a computer.</p></div>
+    </details>
+    <details>
+      <summary>Why did an AI post get through?</summary>
+      <div><p>Because nothing marked it as AI. Veyra acts on labels, tags and proof inside files. An AI video that nobody labelled looks like any other video to it.</p></div>
+    </details>
+    <details>
+      <summary>The browser says Veyra can "read and change all your data on all websites". Why?</summary>
+      <div><p>AI content can show up on any website, so Veyra has to be able to look at any page and hide what it flags. That is what the permission means. Veyra reads pages only inside your browser. It never sends what it reads anywhere, and it has no server to send it to.</p></div>
+    </details>
+    <details>
+      <summary>Does Veyra collect anything about me?</summary>
+      <div><p>No. There is no account, no analytics and no tracking. The only thing saved is your settings, and they are saved in your own browser. See the <a href="privacy.html">privacy policy</a>.</p></div>
+    </details>
+    <details>
+      <summary>Can I get AI posts back after choosing Remove?</summary>
+      <div><p>Yes. Click the Veyra icon and choose Label, Blur or Collapse. The posts come back straight away.</p></div>
+    </details>
+
+    <div class="callout" style="margin-top:22px">
+      <p><b>Still stuck, or found a site where it misses things?</b> <a href="https://github.com/ryannapp12/veyra/issues">Open an issue on GitHub</a>. Say which browser and which website, and what you expected to happen.</p>
+    </div>
+  </section>
+
+  <!-- ===================================================== PRIVACY -->
+  <section id="privacy">
+    <h2>Private by design</h2>
+    <div class="grid c4" style="margin-top:14px">
+      <div class="card"><h3>On your device</h3><p>Everything Veyra does happens inside your browser.</p></div>
+      <div class="card"><h3>Nothing sent</h3><p>No page, picture or address is sent anywhere. Veyra has no servers.</p></div>
+      <div class="card"><h3>No account</h3><p>Nothing to sign up for and nothing to log in to.</p></div>
+      <div class="card"><h3>No analytics</h3><p>No tracking, no usage statistics, no ads.</p></div>
+    </div>
+    <p style="margin-top:16px">Read the full <a href="privacy.html">privacy policy</a>. It is short.</p>
+  </section>
+
+</div>
 </main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Veyra home">
+      <img class="mark" src="img/mark.png" alt="" width="206" height="160">
+      <img class="word" src="img/wordmark.png" alt="Veyra" width="351" height="120" style="height:18px">
+    </a>
+    <nav aria-label="Footer">
+      <a href="#install">Install</a>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="https://github.com/ryannapp12/veyra/issues">Report a problem</a>
+    </nav>
+    <p>Copyright 2026 Veyra. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var CHROME_ZIP = 'https://github.com/ryannapp12/veyra/releases/latest/download/veyra-chrome.zip';
+  var FIREFOX_ZIP = 'https://github.com/ryannapp12/veyra/releases/latest/download/veyra-firefox.zip';
+
+  // STORE_LINKS: when a store approves the listing, paste its link between the
+  // quotes. The big button then becomes a one-click install for that browser.
+  var STORE_LINKS = {
+    chrome: '',   // Chrome Web Store. Also used for Brave, Opera and Vivaldi.
+    edge: '',     // Microsoft Edge Add-ons
+    firefox: '',  // Firefox Add-ons
+    safari: ''    // App Store
+  };
+
+  var NAMES = { chrome: 'Chrome', edge: 'Edge', brave: 'Brave', opera: 'Opera', vivaldi: 'Vivaldi', firefox: 'Firefox' };
+  var OS_NAMES = { windows: 'Windows', mac: 'a Mac', linux: 'Linux', chromebook: 'a Chromebook' };
+  var ADDRESS = { chrome: 'chrome://extensions', edge: 'edge://extensions', brave: 'brave://extensions', opera: 'opera://extensions', vivaldi: 'vivaldi://extensions' };
+
+  var ua = navigator.userAgent || '';
+  var platform = navigator.platform || '';
+  var android = /Android/.test(ua);
+  // An iPad says it is a Mac. A Mac with a touch screen does not exist, so touch gives it away.
+  var ios = !android && (/iPhone|iPad|iPod/.test(ua) || (platform === 'MacIntel' && navigator.maxTouchPoints > 1));
+
+  var os = '';
+  if (!ios && !android) {
+    if (/CrOS/.test(ua)) os = 'chromebook';
+    else if (/Win/.test(platform) || /Windows/.test(ua)) os = 'windows';
+    else if (/Mac/.test(platform)) os = 'mac';
+    else if (/Linux|X11/.test(ua)) os = 'linux';
+  }
+
+  var browser = '';
+  if (ios) browser = 'safari';
+  else if (android) browser = 'android';
+  else if (/Firefox\//.test(ua)) browser = 'firefox';
+  else if (/Edg\//.test(ua)) browser = 'edge';
+  else if (/OPR\//.test(ua)) browser = 'opera';
+  else if (/Vivaldi/.test(ua)) browser = 'vivaldi';
+  else if (navigator.brave) browser = 'brave';
+  else if (/Chrome\//.test(ua)) browser = 'chrome';
+  else if (/Safari\//.test(ua)) browser = 'safari';
+
+  var main = document.getElementById('cta-main');
+  var alt = document.getElementById('cta-alt');
+  var steps = document.getElementById('cta-steps');
+  var detect = document.getElementById('detect');
+  var chromium = document.getElementById('panel-chromium');
+  var panels = { firefox: 'panel-firefox', safari: 'panel-apple', android: 'panel-android' };
+  var current = '';
+
+  function show(id) {
+    var all = document.querySelectorAll('.panel');
+    for (var i = 0; i < all.length; i++) all[i].classList.toggle('on', all[i].id === id);
+  }
+
+  function press(selector, attribute, value) {
+    var buttons = document.querySelectorAll(selector);
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].setAttribute('aria-pressed', buttons[i].getAttribute(attribute) === value ? 'true' : 'false');
+    }
+  }
+
+  function button(text, href) {
+    main.textContent = text;
+    main.setAttribute('href', href);
+  }
+
+  // Set up the page for one browser. "guessed" is true when we worked it out
+  // ourselves, false when the visitor clicked a choice.
+  function choose(which, guessed) {
+    current = which;
+    press('[data-pick]', 'data-pick', which);
+    var where = os && OS_NAMES[os] ? ' on ' + OS_NAMES[os] : '';
+    var lead = guessed ? 'It looks like you are using ' : 'Showing steps for ';
+
+    if (ADDRESS[which]) {
+      show('panel-chromium');
+      chromium.setAttribute('data-browser', which);
+      var store = STORE_LINKS[which === 'edge' ? 'edge' : 'chrome'];
+      alt.style.display = 'none';
+      steps.style.display = '';
+      if (store) {
+        button('Add to ' + NAMES[which], store);
+        detect.textContent = lead + NAMES[which] + where + '. One click installs Veyra from the store.';
+      } else {
+        button('Download for ' + NAMES[which], CHROME_ZIP);
+        detect.textContent = lead + NAMES[which] + where + '. Download, then follow the steps below. It takes about two minutes.';
+      }
+    } else if (which === 'firefox') {
+      show(panels.firefox);
+      alt.style.display = 'none';
+      steps.style.display = '';
+      if (STORE_LINKS.firefox) {
+        button('Add to Firefox', STORE_LINKS.firefox);
+        detect.textContent = lead + 'Firefox' + where + '. One click installs Veyra from Firefox Add-ons.';
+      } else {
+        button('Download for Firefox', FIREFOX_ZIP);
+        detect.textContent = lead + 'Firefox' + where + '. For now Firefox can only load Veyra until it is closed. The steps are below.';
+      }
+    } else if (which === 'safari') {
+      show(panels.safari);
+      alt.style.display = 'none';
+      steps.style.display = 'none';
+      if (STORE_LINKS.safari) {
+        button('Get Veyra on the App Store', STORE_LINKS.safari);
+        detect.textContent = 'Veyra for Safari is on the App Store.';
+      } else {
+        button('See what works on Apple devices', '#install');
+        detect.textContent = ios
+          ? 'Veyra for Safari on iPhone and iPad is not out yet. You can install it today on a computer.'
+          : 'Veyra for Safari is not out yet. On this Mac you can install it today in Chrome, Edge, Brave, Opera or Vivaldi.';
+      }
+    } else if (which === 'android') {
+      show(panels.android);
+      alt.style.display = 'none';
+      steps.style.display = 'none';
+      if (STORE_LINKS.firefox) {
+        button('Get Veyra for Firefox on Android', STORE_LINKS.firefox);
+        detect.textContent = 'Veyra works in Firefox for Android.';
+      } else {
+        button('See what works on Android', '#install');
+        detect.textContent = 'Veyra for Android phones is not out yet. You can install it today on a computer.';
+      }
+    }
+  }
+
+  function chooseOs(which) {
+    os = which;
+    chromium.setAttribute('data-os', which);
+    press('[data-os-pick]', 'data-os-pick', which);
+    if (current) choose(current, false);
+  }
+
+  var picks = document.querySelectorAll('[data-pick]');
+  for (var i = 0; i < picks.length; i++) {
+    picks[i].addEventListener('click', function () { choose(this.getAttribute('data-pick'), false); });
+  }
+  var osPicks = document.querySelectorAll('[data-os-pick]');
+  for (var j = 0; j < osPicks.length; j++) {
+    osPicks[j].addEventListener('click', function () { chooseOs(this.getAttribute('data-os-pick')); });
+  }
+
+  // After a download starts from the big button, bring the steps into view.
+  main.addEventListener('click', function () {
+    if (/\.zip$/.test(main.getAttribute('href') || '')) {
+      setTimeout(function () { document.getElementById('install').scrollIntoView(); }, 700);
+    }
+  });
+
+  var copy = document.getElementById('copy-addr');
+  copy.addEventListener('click', function () {
+    var address = ADDRESS[chromium.getAttribute('data-browser')] || ADDRESS.chrome;
+    var done = function (ok) {
+      copy.textContent = ok ? 'Copied. Now paste it in the address bar.' : 'Could not copy. Please type it.';
+      setTimeout(function () { copy.textContent = 'Copy address'; }, 3500);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(address).then(function () { done(true); }, function () { done(false); });
+    } else {
+      done(false);
+    }
+  });
+
+  if (os) {
+    chromium.setAttribute('data-os', os);
+    press('[data-os-pick]', 'data-os-pick', os);
+  }
+  if (browser) {
+    choose(browser, true);
+  } else {
+    // We could not tell. Leave every download on show and start with the Chrome steps.
+    show('panel-chromium');
+  }
+})();
+</script>
 </body>
 </html>
