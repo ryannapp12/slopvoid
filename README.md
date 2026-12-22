@@ -6,7 +6,7 @@ SlopVoid is a free browser extension that detects, filters and controls
 AI-generated content across the web. It labels, blurs, collapses or completely removes
 posts, videos and images that carry evidence of being AI-generated.
 
-**Get it here: https://ryannapp12.github.io/slopvoid/**
+**Get it here: https://slopvoid.com/**
 
 That page has step-by-step install instructions for Chrome, Edge, Brave, Opera
 and Vivaldi on Windows, Mac, Linux and Chromebook, and for Firefox.
@@ -31,7 +31,7 @@ browser, not inside phone apps.
 ## Privacy
 
 Everything runs on your device. SlopVoid collects nothing and sends nothing.
-Read the [privacy policy](https://ryannapp12.github.io/slopvoid/privacy.html).
+Read the [privacy policy](https://slopvoid.com/privacy.html).
 
 ## Help
 
